@@ -126,7 +126,8 @@ const VARIACOES = {
       let conteudo = pincel((c.texto_tela[0] || 'DECISÃO').toUpperCase(), 500, 92, 72, { cor: CORES.vinho, op: surge(t, tB - 0.3) })
         + pincel(R(c.dados.caixa), 500, ops.length ? 225 : 250, ops.length ? 120 : 150, { cor: '#2b8a3e', op: surge(t, tV) });
       if (surge(t, tV) > 0) conteudo += `<path d="M230,${ops.length ? 250 : 282} q270,${18} 540,0" stroke="#2b8a3e" stroke-width="9" fill="none" stroke-linecap="round" opacity="${surge(t, tV + 0.3)}"/>`;
-      conteudo += pincel((c.dados.pergunta || 'E agora, o que a gente faz?').toUpperCase().slice(0, 34), 500, ops.length ? 320 : 370, 56, { cor: '#1971c2', op: surge(t, tA) });
+      { const pg = (c.dados.pergunta || 'E agora, o que a gente faz?').toUpperCase(), tamP = Math.min(56, Math.floor(56 * 30 / Math.max(30, pg.length)));
+        conteudo += pincel(pg, 500, ops.length ? 320 : 370, tamP, { cor: '#1971c2', op: surge(t, tA) }); }
       ops.forEach((o, i) => { conteudo += pincel('• ' + o, 500, 385 + i * 52, 44, { cor: '#495057', op: surge(t, tA + 0.4 + i * 0.3) }); });
       const yI = ops.length ? 400 + ops.length * 52 : 465;
       conteudo += pincel('SUA IDEIA NOS COMENTÁRIOS', 500, yI, 54, { cor: '#1d3557', op: surge(t, tI) });
