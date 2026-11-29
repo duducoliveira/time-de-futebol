@@ -1,0 +1,154 @@
+{
+  "dia": 23,
+  "seguidores_ontem": 563,
+  "seguidores_hoje": 587,
+  "post_anterior": {
+    "id": "18102723035433523",
+    "caption": "DIA 22 do Poeira FC 🚌\n\nChegou o ônibus: Cometa Empoeirado! E conheça a Segunda Divisão da Várzea. Amanhã a estreia já é clássico contra o Imperial do Morro Alto.\n\nNo caixa sobrou pouco: cada curtida é R$ 1. Deixa a sua ideia, o comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+    "comments_count": 9,
+    "like_count": 127,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgR4hJ-NhAu/",
+    "timestamp": "2026-11-28T09:01:06+0000"
+  },
+  "curtidas": 127,
+  "receita_curtidas": 127,
+  "caixa_atual": 462.0,
+  "caixa_com_curtidas": 589.0,
+  "top_comentarios": [
+    {
+      "usuario": "antoniecharlles",
+      "texto": "Tô desde o início pedindo um gramado sintético pra gente mandar nossos jogos e ainda atrapalhar os adversários. Fora q da pra fazer shows sem estragar o gramado.",
+      "curtidas": 5,
+      "id": "18031359509920510",
+      "timestamp": "2026-11-28T09:56:35+0000"
+    },
+    {
+      "usuario": "alexandretd24",
+      "texto": "Primeiro a comentar me bota no time atacante",
+      "curtidas": 0,
+      "id": "18223770733357062",
+      "timestamp": "2026-11-28T09:29:53+0000"
+    },
+    {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Eu como jogador e capitão do poeira FC venho aqui falar para nossos jogadores que temos que jogar com Raça esse campeonato, e iremos fazer de tudo para ganhar 🔥🔥👏",
+      "curtidas": 0,
+      "id": "17959439610297381",
+      "timestamp": "2026-11-28T09:55:00+0000"
+    },
+    {
+      "usuario": "tiagospak",
+      "texto": "Coloca umas meninas de líder de torcida",
+      "curtidas": 0,
+      "id": "18175260040462918",
+      "timestamp": "2026-11-28T11:45:34+0000"
+    },
+    {
+      "usuario": "joao_paulo2360",
+      "texto": "Compra o material para o treinamento e já começa a treinar, essa nova fase é complicada, mas eu confio. Inclusive, se precisar de goleiro",
+      "curtidas": 0,
+      "id": "17919110643516771",
+      "timestamp": "2026-11-28T12:43:30+0000"
+    },
+    {
+      "usuario": "johnvicente22",
+      "texto": "Primeiro compromisso da temporada. Empoeirado",
+      "curtidas": 0,
+      "id": "18235854580333577",
+      "timestamp": "2026-11-28T15:38:58+0000"
+    },
+    {
+      "usuario": "kelvinzy29",
+      "texto": "VMS fazer vale a pena, pra cima!!",
+      "curtidas": 0,
+      "id": "18113095190269177",
+      "timestamp": "2026-11-28T22:15:02+0000"
+    }
+  ],
+  "avaliacao_comentarios": [
+    {
+      "indice": 0,
+      "usuario": "antoniecharlles",
+      "curtidas": 5,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "Grama no campo já foi feito",
+      "revisar": false
+    },
+    {
+      "indice": 1,
+      "usuario": "alexandretd24",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "jogador novo só pela peneira",
+      "revisar": false
+    },
+    {
+      "indice": 2,
+      "usuario": "beniciocarmocarvalho",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 3,
+      "usuario": "tiagospak",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 4,
+      "usuario": "joao_paulo2360",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "jogador novo só pela peneira",
+      "revisar": false
+    },
+    {
+      "indice": 5,
+      "usuario": "johnvicente22",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 6,
+      "usuario": "kelvinzy29",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    }
+  ],
+  "enquetes": [],
+  "decisao": null,
+  "encerrar_enquetes": [],
+  "nova_enquete": null,
+  "proxima_decisao": {
+    "pergunta": "O que a gente faz agora?",
+    "opcoes": [
+      "Técnico de verdade?",
+      "Bolas novas?",
+      "Outra ideia?"
+    ]
+  }
+}
