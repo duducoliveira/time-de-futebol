@@ -354,6 +354,7 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
         e["liga"] = {"nome": nova["nome"], "rodada": 0, "roteiro": nova.get("roteiro", {}), "times": times,
                      "resultados": [], "rival": nova.get("rival") or anterior.get("rival"),
                      "detalhes": nova.get("detalhes", {}),
+                     "gramados": nova.get("gramados", {}),
                      "tabela": tabela(list(times), [])}
     cal = calendario_do_clube(e)
 
@@ -510,7 +511,9 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
         piada = f"{detalhe}." if detalhe else PIADAS_ADVERSARIO.get(adv, "ninguém sabe nada sobre eles.")
         rival = (liga.get("rival") or {}).get("time") == adv
         if not casa:  # jogo fora: o cenário (muro, torcida, decoração) é do dono da casa
+            gramados = liga.get("gramados") or {}   # ex.: Segunda Divisão: todo campo é de grama (o do rival, sintético)
             local_jogo.update(nome=adv, sigla=_sigla(adv), torcida=briefing.get("torcida_adversario", 320),
+                              gramado=gramados.get(adv) or gramados.get("_padrao") or "terrão",
                               tema="feira" if "Feira" in adv else "churrasco" if "Churrasco" in adv else "padaria" if "Padaria" in adv else "")
         fala_pre = (f"É clássico! Rodada {liga['rodada']}, {'em casa, ' if casa else 'na casa do '}"
                     f"{'contra o ' if casa else ''}maior rival do Poeira: o {adv}. "

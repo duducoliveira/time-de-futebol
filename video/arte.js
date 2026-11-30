@@ -660,7 +660,7 @@ function campo(estrutura, { t = 0, torcida = 0, nome = '', camera = 1 } = {}) {
   s += `<path d="M${CF.xl0},${CF.y0} H${CF.xr0} L${CF.xr1},${CF.y1} H${CF.xl1}Z" fill="${ruim ? '#8fa94a' : grama ? CORES.grama1 : 'url(#gterra)'}"/>`;
   if (grama) for (let i = 0; i < 6; i++) { const a = CF.y0 + i * 170, b = a + 85; s += `<path d="M${cfX(a, -1)},${a} H${cfX(a, 1)} L${cfX(b, 1)},${b} H${cfX(b, -1)}Z" fill="${CORES.grama2}" opacity=".8"/>`; }
   if (ruim) { const r = rng('carecas-campo'); s += carecas(() => { const y = 975 + r() * 900; return [cfF(y, 0.06 + r() * 0.88), y, cfK(y)]; }, 42); }
-  else {
+  else if (!grama) {   // terrão: pedras e poças (grama boa fica lisa)
     const r = rng('pedras');
     for (let i = 0; i < 26; i++) { const y = 980 + r() * 900, x = cfX(y, -1) + 30 + r() * (cfX(y, 1) - cfX(y, -1) - 60); s += `<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="${(10 + r() * 30).toFixed(0)}" ry="${(4 + r() * 8).toFixed(0)}" fill="#8b4a22" opacity=".45"/>`; }
     s += `<ellipse cx="${cfF(1500, 0.18)}" cy="1500" rx="90" ry="22" fill="#7a9cc6" opacity=".5"/><ellipse cx="${cfF(1180, 0.75)}" cy="1180" rx="60" ry="14" fill="#7a9cc6" opacity=".45"/>`;

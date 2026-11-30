@@ -39,7 +39,7 @@ function tvFundo(t, cam, z, yMuro) {
 }
 
 function tvCenario(estrutura, cam, t = 0, { torcida = 0, nome = '', fundo = true } = {}) {
-  const fora = !!window._local, grama = String(estrutura.gramado || '').startsWith('grama'), ruim = estrutura.gramado === 'grama_ruim' && !fora;
+  const fora = !!window._local, grama = String(estrutura.gramado || '').startsWith('grama'), ruim = estrutura.gramado === 'grama_ruim';
   const px = (x, f = 1) => (x - cam) * f + W / 2;                       // paralaxe: f < 1 = longe
   const dentro = (x, folga = 300) => x > TV_X0 - folga && x < TV_X1 + folga;
   let s = '';

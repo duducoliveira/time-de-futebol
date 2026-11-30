@@ -45,6 +45,7 @@ Veja `README.md` (comandos) e `docs/FORMATO.md` (formato e pipeline de vídeo).
   - **Dia 21 — gramado** (exigência da federação), e ele é **bem ruim**: `estrutura.gramado = "grama_ruim"` (grama amarelada com falhas de terra: `carecas()` em arte.js; aparece de frente, na TV e na vista aérea). Ex.: grama de rolo de segunda mão, R$ 3.500, cena `obra` com `acoes: ["grama"]`. O terrão vira lembrança (a torcida vetou a grama antes: usar isso na narração).
   - **Dia 22 — ônibus** para as viagens mais longas: `estrutura.onibus = true`, ônibus velho de 11 m (`onibus()` em arte.js; cena `obra` com `acoes: ["onibus"]`; na variante `chegada` dos jogos fora, ele substitui a Kombi). Ex.: ônibus usado de linha intermunicipal, R$ 4.300. No mesmo dia, apresentar a nova liga: `briefing["nova_liga"]` = conteúdo de `dados/segunda_divisao.json` (o `fechar` guarda a liga antiga em `temporadas` e zera a tabela; rival novo: Imperial do Morro Alto, que tem grama sintética).
   - **Dia 23 — estreia** na Segunda Divisão (rodada 1; roteirizar em `liga.roteiro`).
+- **Campos dos adversários na Segunda Divisão são de grama** (pedido do usuário em 30/11): `liga.gramados` (de `dados/segunda_divisao.json`: `_padrao` = grama, Imperial do Morro Alto = grama_sintetica) vai em `dados.local.gramado` nos jogos fora; o terrão só aparece se a liga não tiver `gramados`. Grama boa não tem pedras/poças.
 - `liga.roteiro[N].outros` fixa o placar de outros jogos da rodada (`{"A x B": [g1, g2]}`).
 
 ## Credenciais (variáveis de ambiente, nunca no código nem no chat)

@@ -419,7 +419,7 @@ function desenharCena(i, t) {
   window._placas = !!(E.estrutura && E.estrutura.placas);
   CAM_SEDE = camSede(E.estrutura);
   if (window._local) E = { ...E, _torcida: window._local.torcida ?? 300,
-    estrutura: { ...E.estrutura, gramado: 'terrão', capacidade: 500, rede: true, iluminacao: false } };
+    estrutura: { ...E.estrutura, gramado: window._local.gramado || 'terrão', capacidade: 500, rede: true, iluminacao: false } };
   const fn = TIPOS[c.tipo] || TIPOS.abertura;
   let svg = fn(t, c.duracao, c, E);
   if (window.ESTILO3D) svg = cena3d(svg);
