@@ -1,0 +1,137 @@
+{
+  "dia": 24,
+  "seguidores_ontem": 587,
+  "seguidores_hoje": 607,
+  "post_anterior": {
+    "id": "17975250588193483",
+    "caption": "DIA 23 do Poeira FC ⚽🚌\n\nEstreia na Segunda Divisão, na casa do rival Imperial do Morro Alto! O Cometa Empoeirado fez a primeira viagem.\n\nO que a gente faz com o dinheiro do caixa? Deixa a sua ideia: o comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+    "comments_count": 10,
+    "like_count": 103,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgUdVrrAeuj/",
+    "timestamp": "2026-11-29T09:01:39+0000"
+  },
+  "curtidas": 103,
+  "receita_curtidas": 103,
+  "caixa_atual": 879.0,
+  "caixa_com_curtidas": 982.0,
+  "top_comentarios": [
+    {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Não iremos comprar campo sintético----------->",
+      "curtidas": 5,
+      "id": "17927001540220195",
+      "timestamp": "2026-11-29T11:01:39+0000"
+    },
+    {
+      "usuario": "johnvicente22",
+      "texto": "A derrota faz parte do jogo, EMPOEIRADOS na vitória e na derrota. Perdemos quando podíamos, de agora em diante, todo jogo é final, vamos em busca do título. ✊🏆🎉🎊",
+      "curtidas": 1,
+      "id": "18355050547281219",
+      "timestamp": "2026-11-29T09:39:50+0000"
+    },
+    {
+      "usuario": "ruanbignoze",
+      "texto": "Bora contrata eu de lateral esq.  Ta faltando um fotografo do time pra divulgar e ganhar mais seguidores....",
+      "curtidas": 0,
+      "id": "18094623830215238",
+      "timestamp": "2026-11-29T09:34:05+0000"
+    },
+    {
+      "usuario": "eudes_andre03",
+      "texto": "Mascote líder de torcida👏👏👏",
+      "curtidas": 0,
+      "id": "18114656945171137",
+      "timestamp": "2026-11-29T11:04:09+0000"
+    },
+    {
+      "usuario": "rodriguess.41",
+      "texto": "Me contrata pra essa zaga!!! Quero a camisa 3",
+      "curtidas": 0,
+      "id": "18098841998404809",
+      "timestamp": "2026-11-29T11:08:56+0000"
+    },
+    {
+      "usuario": "rcacau",
+      "texto": "Quero mais oportunidades nas bolas paradas... Lembrem do goleiro artilheiro.... E tô treinando para tomar menos gols... Confiem...",
+      "curtidas": 0,
+      "id": "18231291667331286",
+      "timestamp": "2026-11-29T13:41:09+0000"
+    }
+  ],
+  "avaliacao_comentarios": [
+    {
+      "indice": 0,
+      "usuario": "beniciocarmocarvalho",
+      "curtidas": 5,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 1,
+      "usuario": "johnvicente22",
+      "curtidas": 1,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 2,
+      "usuario": "ruanbignoze",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 3,
+      "usuario": "eudes_andre03",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 4,
+      "usuario": "rodriguess.41",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "jogador novo só pela peneira",
+      "revisar": false
+    },
+    {
+      "indice": 5,
+      "usuario": "rcacau",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    }
+  ],
+  "enquetes": [],
+  "decisao": null,
+  "encerrar_enquetes": [],
+  "nova_enquete": null,
+  "proxima_decisao": {
+    "pergunta": "O que a gente faz agora?",
+    "opcoes": [
+      "Técnico de verdade?",
+      "Bolas novas?",
+      "Outra ideia?"
+    ]
+  }
+}
