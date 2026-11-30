@@ -353,6 +353,7 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
         times[e["clube"]["nome"]] = nova.get("forca_poeira", anterior["times"].get(e["clube"]["nome"], 40))
         e["liga"] = {"nome": nova["nome"], "rodada": 0, "roteiro": nova.get("roteiro", {}), "times": times,
                      "resultados": [], "rival": nova.get("rival") or anterior.get("rival"),
+                     "detalhes": nova.get("detalhes", {}),
                      "tabela": tabela(list(times), [])}
     cal = calendario_do_clube(e)
 
@@ -399,6 +400,8 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
         nivel = nivel_torcida(hoje, e["estrutura"]["capacidade"])
         nivel_ontem = nivel_torcida(antes, e["estrutura"]["capacidade"])
         variacoes = FALAS_TORCIDA_VARIAS.get(nivel) or [FALAS_TORCIDA[nivel]]
+        if e["estrutura"].get("arquibancada_lateral"):  # já tem arquibancada de verdade
+            variacoes = [x for x in variacoes if "banco de madeira" not in x] or variacoes
         fala_torcida = briefing.get("fala_torcida") or variacoes[(dia - 1) % len(variacoes)]
         cena("estadio", fala_torcida + (" Isso é novidade!" if nivel != nivel_ontem and nivel in
              ("arvore", "laje", "tudo") else ""), [f"{_n(hoje)} TORCEDORES", ROTULO_NIVEL.get(nivel, "")],
@@ -503,7 +506,8 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
         nossos = partida["gols_mandante"] if casa else partida["gols_visitante"]
         deles = partida["gols_visitante"] if casa else partida["gols_mandante"]
         placar_completo = f"{partida['mandante']} {partida['gols_mandante']} x {partida['gols_visitante']} {partida['visitante']}"
-        piada = PIADAS_ADVERSARIO.get(adv, "ninguém sabe nada sobre eles.")
+        detalhe = (liga.get("detalhes") or {}).get(adv)  # ex.: Segunda Divisão (dados/segunda_divisao.json)
+        piada = f"{detalhe}." if detalhe else PIADAS_ADVERSARIO.get(adv, "ninguém sabe nada sobre eles.")
         rival = (liga.get("rival") or {}).get("time") == adv
         if not casa:  # jogo fora: o cenário (muro, torcida, decoração) é do dono da casa
             local_jogo.update(nome=adv, sigla=_sigla(adv), torcida=briefing.get("torcida_adversario", 320),
