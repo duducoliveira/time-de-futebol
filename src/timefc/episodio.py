@@ -402,7 +402,7 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
         nivel_ontem = nivel_torcida(antes, e["estrutura"]["capacidade"])
         variacoes = FALAS_TORCIDA_VARIAS.get(nivel) or [FALAS_TORCIDA[nivel]]
         if e["estrutura"].get("arquibancada_lateral"):  # já tem arquibancada de verdade
-            variacoes = [x for x in variacoes if "banco de madeira" not in x] or variacoes
+            variacoes = [x for x in variacoes if "banco de madeira" not in x and "dividindo banco" not in x] or variacoes
         fala_torcida = briefing.get("fala_torcida") or variacoes[(dia - 1) % len(variacoes)]
         cena("estadio", fala_torcida + (" Isso é novidade!" if nivel != nivel_ontem and nivel in
              ("arvore", "laje", "tudo") else ""), [f"{_n(hoje)} TORCEDORES", ROTULO_NIVEL.get(nivel, "")],

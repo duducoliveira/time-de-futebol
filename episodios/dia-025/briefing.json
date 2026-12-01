@@ -1,0 +1,131 @@
+{
+ "dia": 25,
+ "seguidores_ontem": 607,
+ "seguidores_hoje": 621,
+ "post_anterior": {
+  "id": "18116281991579421",
+  "caption": "DIA 24 do Poeira FC ⚽\n\nTem R$ 982 no caixa: o que a gente faz? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+  "comments_count": 10,
+  "like_count": 93,
+  "media_product_type": "REELS",
+  "media_type": "VIDEO",
+  "permalink": "https://www.instagram.com/reel/DgXCHcrNQKI/",
+  "timestamp": "2026-11-30T09:01:12+0000"
+ },
+ "curtidas": 93,
+ "receita_curtidas": 93,
+ "caixa_atual": 982.0,
+ "caixa_com_curtidas": 1075.0,
+ "top_comentarios": [
+  {
+   "usuario": "beniciocarmocarvalho",
+   "texto": "Eu como capitão e jogador do poeira quero agradecer os jogadores pela vitória e os torcedores que compareceram no estádio",
+   "curtidas": 2,
+   "id": "17960643204268328",
+   "timestamp": "2026-11-30T10:42:04+0000"
+  },
+  {
+   "usuario": "johnvicente22",
+   "texto": "A festa da torcida no campo do adversário foi lindo de ver... Próximo jogo vamos estrear o bandeirão novo. 🔥🙌🙌🙌",
+   "curtidas": 1,
+   "id": "18123972113057295",
+   "timestamp": "2026-11-30T09:37:41+0000"
+  },
+  {
+   "usuario": "fernandogontijo13",
+   "texto": "Bora colocar esse dinheiro no cdb do banco master",
+   "curtidas": 1,
+   "id": "18128305721486082",
+   "timestamp": "2026-11-30T10:23:02+0000"
+  },
+  {
+   "usuario": "rcacau",
+   "texto": "Boa vitória.... E agradeço ao professor pela oportunidade na cobrança dessa falta.... E seguimos treinando para dar mais vitórias ao Poeira...",
+   "curtidas": 0,
+   "id": "17919055329352417",
+   "timestamp": "2026-11-30T11:13:20+0000"
+  }
+ ],
+ "avaliacao_comentarios": [
+  {
+   "indice": 0,
+   "usuario": "beniciocarmocarvalho",
+   "curtidas": 2,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+   "revisar": true
+  },
+  {
+   "indice": 1,
+   "usuario": "johnvicente22",
+   "curtidas": 1,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+   "revisar": true
+  },
+  {
+   "indice": 2,
+   "usuario": "fernandogontijo13",
+   "curtidas": 1,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+   "revisar": true
+  },
+  {
+   "indice": 3,
+   "usuario": "rcacau",
+   "curtidas": 0,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+   "revisar": true
+  }
+ ],
+ "enquetes": [],
+ "decisao": null,
+ "encerrar_enquetes": [],
+ "nova_enquete": null,
+ "proxima_decisao": {
+  "pergunta": "Tem R$ 4.494 no caixa: o que a gente faz?",
+  "opcoes": [
+   "Sua ideia aqui?"
+  ]
+ },
+ "tema": "ESTREIA EM CASA",
+ "tema_falado": "estreia em casa na Segunda Divisão",
+ "historia": {
+  "comentarios": [
+   {
+    "narracao": "O capitão Benício agradeceu os jogadores e a torcida. O John avisou: hoje estreia o bandeirão novo. E o Fernando quer botar o dinheiro no banco... A Dona Cida já respondeu: o dinheiro do Poeira fica no pote de sorvete, atrás do balcão!",
+    "comentarios": [
+     {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Eu como capitão e jogador do poeira quero agradecer os jogadores pela vitória e os torcedores que compareceram no estádio",
+      "curtidas": 2,
+      "chave": "benício",
+      "selo": "COMENTÁRIO MAIS CURTIDO"
+     },
+     {
+      "usuario": "johnvicente22",
+      "texto": "A festa da torcida no campo do adversário foi lindo de ver... Próximo jogo vamos estrear o bandeirão novo. 🔥🙌🙌🙌",
+      "curtidas": 1,
+      "chave": "john"
+     },
+     {
+      "usuario": "fernandogontijo13",
+      "texto": "Bora colocar esse dinheiro no cdb do banco master",
+      "curtidas": 1,
+      "chave": "fernando"
+     }
+    ]
+   }
+  ]
+ }
+}

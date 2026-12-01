@@ -1,0 +1,1240 @@
+{
+ "dia": 25,
+ "clube": "Poeira FC",
+ "caixa": 4494.0,
+ "torcida": 621,
+ "posicao": 4,
+ "partida": {
+  "mandante": "Poeira FC",
+  "visitante": "Fogareiro EC",
+  "gols": [
+   {
+    "minuto": 72,
+    "time": "Poeira FC",
+    "autor": "Bujão"
+   }
+  ],
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "rodada": 3
+ },
+ "cenas": [
+  {
+   "id": "01-capa",
+   "tipo": "capa",
+   "narracao": "Dia 25: estreia em casa na Segunda Divisão!",
+   "texto_tela": [
+    "DIA 25"
+   ],
+   "dados": {
+    "tema": "ESTREIA EM CASA",
+    "antes": 607,
+    "hud": {
+     "torcida": 621,
+     "caixa": 1075.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "aereo"
+   }
+  },
+  {
+   "id": "02-evolucao",
+   "tipo": "evolucao",
+   "narracao": "Lembrando: cada seguidor é um torcedor, cada curtida é um real no caixa. Ontem, 607 torcedores. Hoje: 621! E o caixa saiu de R$ 982 pra 1.075!",
+   "texto_tela": [
+    "DIA 25"
+   ],
+   "dados": {
+    "antes": 607,
+    "torcida": 621,
+    "caixa_antes": 982.0,
+    "caixa": 1075.0,
+    "curtidas": 93,
+    "hud": {
+     "torcida": 621,
+     "caixa": 1075.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "balcao"
+   }
+  },
+  {
+   "id": "03-estadio",
+   "tipo": "estadio",
+   "narracao": "Chegou torcedor de tudo quanto é canto do bairro!",
+   "texto_tela": [
+    "621 TORCEDORES"
+   ],
+   "dados": {
+    "antes": 607,
+    "torcida": 621,
+    "nivel": "enchendo",
+    "hud": {
+     "torcida": 621,
+     "caixa": 1075.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "arquibancada"
+   }
+  },
+  {
+   "id": "04-comentarios",
+   "tipo": "comentarios",
+   "narracao": "O capitão Benício agradeceu os jogadores e a torcida. O John avisou: hoje estreia o bandeirão novo. E o Fernando quer botar o dinheiro no banco... A Dona Cida já respondeu: o dinheiro do Poeira fica no pote de sorvete, atrás do balcão!",
+   "texto_tela": [],
+   "dados": {
+    "comentarios": [
+     {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Eu como capitão e jogador do poeira quero agradecer os jogadores pela vitória e os torcedores que compareceram no estádio",
+      "curtidas": 2,
+      "chave": "benício",
+      "selo": "COMENTÁRIO MAIS CURTIDO"
+     },
+     {
+      "usuario": "johnvicente22",
+      "texto": "A festa da torcida no campo do adversário foi lindo de ver... Próximo jogo vamos estrear o bandeirão novo. 🔥🙌🙌🙌",
+      "curtidas": 1,
+      "chave": "john"
+     },
+     {
+      "usuario": "fernandogontijo13",
+      "texto": "Bora colocar esse dinheiro no cdb do banco master",
+      "curtidas": 1,
+      "chave": "fernando"
+     }
+    ],
+    "hud": {
+     "torcida": 621,
+     "caixa": 1075.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "rua"
+   }
+  },
+  {
+   "id": "05-pre_jogo",
+   "tipo": "pre_jogo",
+   "narracao": "Rodada 3, em casa, contra o Fogareiro EC. Detalhe: o churrasco começa antes do aquecimento.",
+   "texto_tela": [
+    "RODADA 3",
+    "EM CASA"
+   ],
+   "dados": {
+    "mandante": "Poeira FC",
+    "visitante": "Fogareiro EC",
+    "hud": {
+     "torcida": 621,
+     "caixa": 1075.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "vestiario",
+    "noite": true
+   }
+  },
+  {
+   "id": "06-apelido",
+   "tipo": "apelido",
+   "narracao": "E o Padeiro ganhou apelido novo: volante Boleto. Chega todo mês e não tem como fugir!",
+   "texto_tela": [
+    "#5 PADEIRO"
+   ],
+   "dados": {
+    "alvo": "nosso",
+    "numero": "5",
+    "nome": "Padeiro",
+    "posicao": "volante",
+    "apelido": "Boleto",
+    "piada": "chega todo mês e não tem como fugir",
+    "hud": {
+     "torcida": 621,
+     "caixa": 1075.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "figurinha",
+    "noite": true
+   }
+  },
+  {
+   "id": "07-gol",
+   "tipo": "gol",
+   "narracao": "[excited] O Bujão arrisca de muito longe... bateu! A bola quicou numa careca do gramado e enganou o goleiro! [shouting] GOOOOOOL! [excited] BUJÃO, aos 72! O gramado ruim joga com o Poeira!",
+   "texto_tela": [
+    "72'",
+    "GOOOOL!"
+   ],
+   "dados": {
+    "culpado": null,
+    "lance_tipo": "longe",
+    "comemoracao": "aviao",
+    "autor_numero": "9",
+    "passador_numero": "15",
+    "minuto": 72,
+    "nosso": true,
+    "estilo_voz": "grito",
+    "autor": "Bujão",
+    "placar": [
+     1,
+     0
+    ],
+    "mandante": "Poeira FC",
+    "visitante": "Fogareiro EC",
+    "hud": {
+     "torcida": 621,
+     "caixa": 1075.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "noite": true
+   }
+  },
+  {
+   "id": "08-fim_de_jogo",
+   "tipo": "fim_de_jogo",
+   "narracao": "Apita o árbitro! Vitória do Poeira, 1 a 0, na estreia em casa na Segunda Divisão!",
+   "texto_tela": [
+    "FIM DE JOGO",
+    "Poeira FC 1 x 0 Fogareiro EC"
+   ],
+   "dados": {
+    "resultado": "vitória",
+    "placar": [
+     1,
+     0
+    ],
+    "mandante": "Poeira FC",
+    "visitante": "Fogareiro EC",
+    "hud": {
+     "torcida": 621,
+     "caixa": 1075.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "placar",
+    "noite": true
+   }
+  },
+  {
+   "id": "09-bilheteria",
+   "tipo": "bilheteria",
+   "narracao": "Na bilheteria: 621 pagantes, a 3 reais cada. 1.863 reais pro clube! Mais 621 da Barraca do Guigs. E no varal, 19 camisas vendidas: mais 475. E as placas de publicidade: mais 150. E o estacionamento: 31 carros, mais 310. Somando tudo: 3.419 reais, e o caixa foi pra 4.494!",
+   "texto_tela": [
+    "621 × R$ 3 = R$ 1.863"
+   ],
+   "dados": {
+    "publico": 621,
+    "ingresso": 3,
+    "receita": 3419,
+    "camisas": 19,
+    "placas": 150,
+    "estacionamento": 310,
+    "carros": 31,
+    "bilheteria": 1863,
+    "lanche": 621,
+    "venda": 475,
+    "barraca": "Barraca do Guigs",
+    "preco_camisa": 25,
+    "caixa": 4494.0,
+    "hud": {
+     "torcida": 621,
+     "caixa": 4494.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "caderno",
+    "noite": true
+   }
+  },
+  {
+   "id": "10-tabela",
+   "tipo": "tabela",
+   "narracao": "Na tabela, o Poeira está em 4º lugar.",
+   "texto_tela": [
+    "SEGUNDA DIVISÃO DA VÁRZEA",
+    "4º LUGAR"
+   ],
+   "dados": {
+    "tabela": [
+     {
+      "time": "Imperial do Morro Alto",
+      "j": 3,
+      "v": 3,
+      "e": 0,
+      "d": 0,
+      "gp": 7,
+      "gc": 2,
+      "pts": 9,
+      "pos": 1,
+      "sg": 5
+     },
+     {
+      "time": "Ponte Velha FC",
+      "j": 3,
+      "v": 2,
+      "e": 1,
+      "d": 0,
+      "gp": 8,
+      "gc": 3,
+      "pts": 7,
+      "pos": 2,
+      "sg": 5
+     },
+     {
+      "time": "Cerâmica Paulistinha",
+      "j": 3,
+      "v": 2,
+      "e": 1,
+      "d": 0,
+      "gp": 4,
+      "gc": 1,
+      "pts": 7,
+      "pos": 3,
+      "sg": 3
+     },
+     {
+      "time": "Poeira FC",
+      "j": 3,
+      "v": 2,
+      "e": 0,
+      "d": 1,
+      "gp": 4,
+      "gc": 3,
+      "pts": 6,
+      "pos": 4,
+      "sg": 1
+     },
+     {
+      "time": "Sport Club Rodoviária",
+      "j": 3,
+      "v": 1,
+      "e": 1,
+      "d": 1,
+      "gp": 3,
+      "gc": 2,
+      "pts": 4,
+      "pos": 5,
+      "sg": 1
+     },
+     {
+      "time": "Mecânica Bigode FC",
+      "j": 3,
+      "v": 1,
+      "e": 1,
+      "d": 1,
+      "gp": 4,
+      "gc": 5,
+      "pts": 4,
+      "pos": 6,
+      "sg": -1
+     },
+     {
+      "time": "Unidos da Ladeira",
+      "j": 3,
+      "v": 1,
+      "e": 0,
+      "d": 2,
+      "gp": 2,
+      "gc": 6,
+      "pts": 3,
+      "pos": 7,
+      "sg": -4
+     },
+     {
+      "time": "Esporte Clube Fumaça",
+      "j": 3,
+      "v": 0,
+      "e": 1,
+      "d": 2,
+      "gp": 2,
+      "gc": 5,
+      "pts": 1,
+      "pos": 8,
+      "sg": -3
+     },
+     {
+      "time": "Asa Delta da Pedreira",
+      "j": 3,
+      "v": 0,
+      "e": 1,
+      "d": 2,
+      "gp": 1,
+      "gc": 4,
+      "pts": 1,
+      "pos": 9,
+      "sg": -3
+     },
+     {
+      "time": "Fogareiro EC",
+      "j": 3,
+      "v": 0,
+      "e": 0,
+      "d": 3,
+      "gp": 0,
+      "gc": 4,
+      "pts": 0,
+      "pos": 10,
+      "sg": -4
+     }
+    ],
+    "posicao": 4,
+    "hud": {
+     "torcida": 621,
+     "caixa": 4494.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "card"
+   }
+  },
+  {
+   "id": "11-decisao",
+   "tipo": "decisao",
+   "narracao": "No caixa, 4.494 reais. O que a gente faz agora? O comentário mais curtido decide.",
+   "texto_tela": [
+    "DECISÃO #25",
+    "COMENTÁRIO MAIS CURTIDO DECIDE"
+   ],
+   "dados": {
+    "opcoes": [
+     "Sua ideia aqui?"
+    ],
+    "caixa": 4494.0,
+    "pergunta": "Tem R$ 4.494 no caixa: o que a gente faz?",
+    "hud": {
+     "torcida": 621,
+     "caixa": 4494.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "quadro"
+   }
+  },
+  {
+   "id": "12-encerramento",
+   "tipo": "encerramento",
+   "narracao": "Amanhã tem Poeira contra o Mecânica Bigode FC. Então já sabe: segue pra virar torcedor, curte pra encher o caixa, e comenta o que a gente faz. Até amanhã!",
+   "texto_tela": [
+    "@poeira.fc"
+   ],
+   "dados": {
+    "proximo": [
+     "Mecânica Bigode FC",
+     "Poeira FC"
+    ],
+    "hud": {
+     "torcida": 621,
+     "caixa": 4494.0
+    },
+    "estrutura": {
+     "gramado": "grama_ruim",
+     "capacidade": 2000,
+     "arquibancada": "dois bancos de madeira",
+     "telhado": true,
+     "vestiario": "vestiário com chuveiro quente",
+     "uniforme": "novo",
+     "rede": true,
+     "bolas": true,
+     "iluminacao": true,
+     "lanchonete": "Barraca do Guigs",
+     "tecnico": false,
+     "kombi": true,
+     "banco_reservas": true,
+     "cabare_proibido": true,
+     "uniforme_remendado": true,
+     "varal_camisas": true,
+     "charanga": true,
+     "pomponetes": true,
+     "terrao_por_escolha": true,
+     "placas": true,
+     "mascote": "Caramelo",
+     "organizada": "Poeira Levantada",
+     "patrocinio": "MÚSCULO DE AÇO",
+     "aquecimento": true,
+     "vestiario_predio": true,
+     "live": true,
+     "socio_torcedor": {
+      "inicio": 16,
+      "mensalidade": 10,
+      "pct": 0.05,
+      "desconto": 0.1
+     },
+     "arquibancada_lateral": "esquerda",
+     "ala_visitante": {
+      "inicio": 18,
+      "preco": 5
+     },
+     "estacionamento": {
+      "inicio": 19,
+      "preco": 10,
+      "pct": 0.05
+     },
+     "onibus": {
+      "nome": "Cometa Empoeirado"
+     }
+    },
+    "variante": "por_do_sol"
+   }
+  }
+ ],
+ "estado": {
+  "clube": {
+   "nome": "Poeira FC",
+   "nome_falado": "Poeira",
+   "sigla": "PFC",
+   "instagram": "@poeira.fc",
+   "instagram_id": "17841453282683112",
+   "buffer_canal_id": "6aed11bde29c69a171783476",
+   "repo_videos": "duducoliveira/poeirafc-videos",
+   "fundado_no_dia": 0,
+   "forca": 34,
+   "estadio": "Campo do Poeira",
+   "piada_estadio": "E quando venta, você entende o nome do time.",
+   "capitao": "7"
+  },
+  "estrutura": {
+   "gramado": "grama_ruim",
+   "capacidade": 2000,
+   "arquibancada": "dois bancos de madeira",
+   "telhado": true,
+   "vestiario": "vestiário com chuveiro quente",
+   "uniforme": "novo",
+   "rede": true,
+   "bolas": true,
+   "iluminacao": true,
+   "lanchonete": "Barraca do Guigs",
+   "tecnico": false,
+   "kombi": true,
+   "banco_reservas": true,
+   "cabare_proibido": true,
+   "uniforme_remendado": true,
+   "varal_camisas": true,
+   "charanga": true,
+   "pomponetes": true,
+   "terrao_por_escolha": true,
+   "placas": true,
+   "mascote": "Caramelo",
+   "organizada": "Poeira Levantada",
+   "patrocinio": "MÚSCULO DE AÇO",
+   "aquecimento": true,
+   "vestiario_predio": true,
+   "live": true,
+   "socio_torcedor": {
+    "inicio": 16,
+    "mensalidade": 10,
+    "pct": 0.05,
+    "desconto": 0.1
+   },
+   "arquibancada_lateral": "esquerda",
+   "ala_visitante": {
+    "inicio": 18,
+    "preco": 5
+   },
+   "estacionamento": {
+    "inicio": 19,
+    "preco": 10,
+    "pct": 0.05
+   },
+   "onibus": {
+    "nome": "Cometa Empoeirado"
+   }
+  },
+  "elenco": {
+   "1": {
+    "nome": "Baixinho",
+    "posicao": "GOL",
+    "traco": "1,63 m; pula muito, alcança pouco"
+   },
+   "2": {
+    "nome": "Zé Marmita",
+    "posicao": "LD",
+    "traco": "entregador; sai no intervalo pra fazer entrega"
+   },
+   "3": {
+    "nome": "Tonhão",
+    "posicao": "ZAG",
+    "traco": "pedreiro; nunca perdeu uma dividida, nunca acertou um passe"
+   },
+   "4": {
+    "nome": "Professor",
+    "posicao": "ZAG",
+    "traco": "51 anos; não corre, se posiciona",
+    "apelido": "Feriado Prolongado"
+   },
+   "5": {
+    "nome": "Padeiro",
+    "posicao": "VOL",
+    "traco": "chega direto do forno, com pão pra todo mundo",
+    "apelido": "Boleto"
+   },
+   "6": {
+    "nome": "Chinelinho",
+    "posicao": "LE",
+    "traco": "joga com chuteira emprestada dois números maior",
+    "apelido": "Salário do Mês"
+   },
+   "7": {
+    "nome": "Benício",
+    "posicao": "MEI",
+    "traco": "o ex-Biquinho, meia camisa 7",
+    "instagram": "beniciocarmocarvalho",
+    "chegou_no_dia": 4,
+    "chave": "biquinho"
+   },
+   "8": {
+    "nome": "Nenê",
+    "posicao": "MEI",
+    "traco": "16 anos, filho da Dona Cida; o único que sabe jogar"
+   },
+   "9": {
+    "nome": "Bujão",
+    "posicao": "CA",
+    "traco": "118 kg; finaliza muito bem, parado"
+   },
+   "10": {
+    "nome": "Maestro",
+    "posicao": "MEI",
+    "traco": "44 anos; conta do teste que fez num time grande em 98",
+    "apelido": "Chave de Carro"
+   },
+   "11": {
+    "nome": "Sumido",
+    "posicao": "PE",
+    "traco": "ninguém sabe onde mora; aparece só no jogo",
+    "apelido": "Ex-Namorada"
+   },
+   "12": {
+    "nome": "Gabriel",
+    "posicao": "ZAG",
+    "traco": "se apresentou nos comentários: 'Gabriel, zagueiro'",
+    "instagram": "gabriel_rzt1221",
+    "chegou_no_dia": 2,
+    "chave": "gabriel",
+    "apelido": "Whisky do Paraguai"
+   },
+   "13": {
+    "nome": "Fé no Justo",
+    "posicao": "VOL",
+    "traco": "levantou a mão nos comentários",
+    "instagram": "_fe_no_justo_._777",
+    "chegou_no_dia": 2,
+    "chave": "fé",
+    "apelido": "Pedágio"
+   },
+   "14": {
+    "nome": "Zé Kaun",
+    "posicao": "PE",
+    "traco": "respondeu com três emojis e foi contratado",
+    "instagram": "j_o_s_e_k_a_u_n",
+    "chegou_no_dia": 2,
+    "chave": "zé",
+    "apelido": "Viagra em Idoso"
+   },
+   "15": {
+    "nome": "Khauan",
+    "posicao": "CA",
+    "traco": "chegou pela peneira: 'bora subir esse time'",
+    "instagram": "khauan.ribero",
+    "chegou_no_dia": 4,
+    "chave": "khauan",
+    "apelido": "Quinta-Feira"
+   },
+   "16": {
+    "nome": "Rodrigo Moura",
+    "posicao": "LD",
+    "apelido": "Soldado de Guerra",
+    "traco": "vai, mas ninguém sabe se volta",
+    "instagram": "rodrigo_smoura01",
+    "chegou_no_dia": 4,
+    "chave": "rodrigo"
+   },
+   "18": {
+    "nome": "Saci",
+    "posicao": "CA",
+    "apelido": "Uma Perna Só",
+    "traco": "só faz gol de bicicleta",
+    "instagram": "alisoonjesus",
+    "chegou_no_dia": 4,
+    "chave": "saci"
+   },
+   "19": {
+    "nome": "Kelvin",
+    "posicao": "PD",
+    "traco": "ponta direita da peneira",
+    "instagram": "kelvinzy29",
+    "chegou_no_dia": 4,
+    "chave": "kelvin",
+    "apelido": "Promoção de Black Friday"
+   },
+   "77": {
+    "nome": "Foguete",
+    "posicao": "PD",
+    "traco": "o mais rápido do bairro; não tem freio"
+   },
+   "20": {
+    "nome": "Cacau",
+    "posicao": "GOL",
+    "apelido": "Goleiro Artilheiro",
+    "traco": "além de defender, faz gol",
+    "instagram": "rcacau",
+    "chegou_no_dia": 17,
+    "chave": "cacau"
+   },
+   "21": {
+    "nome": "Eudes",
+    "posicao": "ZAG",
+    "traco": "o mais curtido da peneira dos 500",
+    "instagram": "eudes_andre03",
+    "chegou_no_dia": 17,
+    "chave": "eudes",
+    "apelido": "Segunda-Feira"
+   },
+   "22": {
+    "nome": "Bruno Lerner",
+    "posicao": "VOL",
+    "apelido": "Canela",
+    "traco": "da cabeça pra baixo é tudo canela; ótimo de cabeça",
+    "instagram": "lernerbruninho",
+    "chegou_no_dia": 17,
+    "chave": "bruno"
+   }
+  },
+  "personagens": {
+   "narrador": {
+    "nome": "Tião",
+    "papel": "locutor da rádio comunitária, narra tudo como se fosse final de Copa",
+    "voz": "rpNe0HOx7heUulPiOEaG"
+   },
+   "presidente": {
+    "nome": "Dona Cida",
+    "papel": "dona do bar da esquina; presidente, tesoureira e roupeira do clube"
+   },
+   "diretor": {
+    "nome": "Ragazzo",
+    "cargo": "diretor de futebol (estagiário)",
+    "instagram": "gabriel_ragazzo1",
+    "chave": "ragazzo"
+   },
+   "tecnico": {
+    "nome": "Gilberto Teles",
+    "cargo": "técnico",
+    "instagram": "gilbertoteles_",
+    "chave": "gilberto",
+    "esquema": "3-4-2-1"
+   },
+   "costureira": {
+    "nome": "Dona Neide",
+    "cargo": "costureira do bairro"
+   },
+   "auxiliar": {
+    "nome": "Talles",
+    "cargo": "auxiliar técnico (voluntário)",
+    "instagram": "talles_silva"
+   }
+  },
+  "liga": "Segunda Divisão da Várzea",
+  "moeda": "R$"
+ },
+ "legenda": "DIA 25 do Poeira FC ⚽\n\nTem R$ 4.494 no caixa: o que a gente faz? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+ "primeiro_comentario": "Tem R$ 4.494 no caixa: o que a gente faz? 👇"
+}
