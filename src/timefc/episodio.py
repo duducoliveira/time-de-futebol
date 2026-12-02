@@ -590,7 +590,7 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
                     if piada_gol:
                         usadas.remove(piada_gol)
                     txt = fixo.format(adv=adv, m=g["minuto"], ns=_n(ns), ds=_n(ds))
-                elif ultimo and ns < ds and any(x["time"] == nome for x in gols[:i]):
+                elif ultimo and ns == ds - 1 and any(_placar_nosso(gols[:k + 1], nome) > 0 for k in range(i)):
                     txt = (f"Ah, não... Gol do {adv}, aos {g['minuto']}. Eles viraram o jogo: "
                            f"{_n(ds)} a {_n(ns)}. {'A torcida ficou em silêncio.' if casa else 'A casa deles veio abaixo.'}")
                 elif ultimo and ns == ds:

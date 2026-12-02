@@ -1,0 +1,86 @@
+{
+  "dia": 26,
+  "seguidores_ontem": 621,
+  "seguidores_hoje": 621,
+  "post_anterior": {
+    "id": "18105148418375093",
+    "caption": "DIA 25 do Poeira FC ⚽\n\nTem R$ 4.494 no caixa: o que a gente faz? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+    "comments_count": 7,
+    "like_count": 43,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgZm87HhvOq/",
+    "timestamp": "2026-12-01T09:01:38+0000"
+  },
+  "curtidas": 43,
+  "receita_curtidas": 43,
+  "caixa_atual": 4494.0,
+  "caixa_com_curtidas": 4537.0,
+  "top_comentarios": [
+    {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Eu e o cacau nosso goleiro vamos dividir quem bate falta e pênalti, eu baterei falta e ele pênalti",
+      "curtidas": 2,
+      "id": "18136130101814440",
+      "timestamp": "2026-12-01T10:43:07+0000"
+    },
+    {
+      "usuario": "eudes_andre03",
+      "texto": "Nova peneira  para  fortaleceu time para primeira divisão. 🙀Vamoooooos poeiraaaaaaaaaaaaaaaaaaaa  Poeiraa poeiraa poeira levantou poeira 🕺🏾🕺🏾🕺🏾🕺🏾🕺🏾🕺🏾",
+      "curtidas": 0,
+      "id": "18653893180063277",
+      "timestamp": "2026-12-01T09:31:55+0000"
+    },
+    {
+      "usuario": "fernandogontijo13",
+      "texto": "Estão esquecendo de pegar o dinheiro do programa de sócio, 10 reais por semana por torcedor.",
+      "curtidas": 0,
+      "id": "18064630175565566",
+      "timestamp": "2026-12-01T10:33:43+0000"
+    }
+  ],
+  "avaliacao_comentarios": [
+    {
+      "indice": 0,
+      "usuario": "beniciocarmocarvalho",
+      "curtidas": 2,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 1,
+      "usuario": "eudes_andre03",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 2,
+      "usuario": "fernandogontijo13",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    }
+  ],
+  "enquetes": [],
+  "decisao": null,
+  "encerrar_enquetes": [],
+  "nova_enquete": null,
+  "proxima_decisao": {
+    "pergunta": "O que a gente faz agora?",
+    "opcoes": [
+      "Bolas novas?",
+      "Técnico de verdade?",
+      "Outra ideia?"
+    ]
+  }
+}
