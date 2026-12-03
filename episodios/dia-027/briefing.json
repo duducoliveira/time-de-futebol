@@ -1,0 +1,158 @@
+{
+ "dia": 27,
+ "seguidores_ontem": 621,
+ "seguidores_hoje": 628,
+ "post_anterior": {
+  "id": "18052378802824892",
+  "caption": "DIA 26 do Poeira FC ⚽\n\nTem R$ 4.537 no caixa: o que a gente faz? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+  "comments_count": 9,
+  "like_count": 73,
+  "media_product_type": "REELS",
+  "media_type": "VIDEO",
+  "permalink": "https://www.instagram.com/reel/DgcLzyJSJrz/",
+  "timestamp": "2026-12-02T09:02:25+0000"
+ },
+ "curtidas": 73,
+ "receita_curtidas": 73,
+ "caixa_atual": 4537.0,
+ "caixa_com_curtidas": 4610.0,
+ "top_comentarios": [
+  {
+   "usuario": "46.pietro.august",
+   "texto": "Funda uma torcida organizada, com faixas e material",
+   "curtidas": 3,
+   "id": "18126773867591034",
+   "timestamp": "2026-12-02T10:27:01+0000"
+  },
+  {
+   "usuario": "rcacau",
+   "texto": "Benício pode deixar eu cobrar umas faltas de vez em quando.. só para variar heim.. rsrrs",
+   "curtidas": 1,
+   "id": "18254525629313506",
+   "timestamp": "2026-12-02T10:46:46+0000"
+  },
+  {
+   "usuario": "eudes_andre03",
+   "texto": "Novo terno de preferência amarelo",
+   "curtidas": 0,
+   "id": "18131570668803245",
+   "timestamp": "2026-12-02T09:32:59+0000"
+  },
+  {
+   "usuario": "renny_gomes95",
+   "texto": "Falto o samuray ai na ponta direita",
+   "curtidas": 0,
+   "id": "18574940113074044",
+   "timestamp": "2026-12-02T09:40:26+0000"
+  },
+  {
+   "usuario": "beniciocarmocarvalho",
+   "texto": "Eu e o cacau vamos revezar assim uma vez de cada batendo cada um, por exemplo a próxima falta ele bate",
+   "curtidas": 0,
+   "id": "18500690848108836",
+   "timestamp": "2026-12-02T10:48:00+0000"
+  }
+ ],
+ "avaliacao_comentarios": [
+  {
+   "indice": 0,
+   "usuario": "46.pietro.august",
+   "curtidas": 3,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+   "revisar": true
+  },
+  {
+   "indice": 1,
+   "usuario": "rcacau",
+   "curtidas": 1,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+   "revisar": true
+  },
+  {
+   "indice": 2,
+   "usuario": "eudes_andre03",
+   "curtidas": 0,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+   "revisar": true
+  },
+  {
+   "indice": 3,
+   "usuario": "renny_gomes95",
+   "curtidas": 0,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+   "revisar": true
+  },
+  {
+   "indice": 4,
+   "usuario": "beniciocarmocarvalho",
+   "curtidas": 0,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+   "revisar": true
+  }
+ ],
+ "enquetes": [],
+ "decisao": {
+  "comentario": null,
+  "acoes": [
+   "organizada"
+  ],
+  "autor": "46.pietro.august",
+  "titulo": "Material novo da organizada",
+  "interpretacao": "Faixas, bumbo e bandeirinhas novos para a Poeira Levantada.",
+  "custo": 300,
+  "efeitos": {
+   "estrutura.organizada_material": true
+  },
+  "narracao_obra": "Pedido do Pietro: torcida organizada com faixas e material! Pietro, a organizada já existe, é a Poeira Levantada... só faltava o material! Trezentos reais em faixa nova, bumbo e bandeirinha!"
+ },
+ "encerrar_enquetes": [],
+ "nova_enquete": null,
+ "proxima_decisao": {
+  "pergunta": "O que a gente faz agora?",
+  "opcoes": [
+   "Sua ideia aqui?"
+  ]
+ },
+ "historia": {
+  "comentarios": [
+   {
+    "narracao": "O Cacau pediu pra bater umas faltas, e o capitão Benício topou: agora é revezamento, e a próxima falta é do goleiro! E o zagueiro Eudes já fez o pedido dele: terno novo, de preferência amarelo.",
+    "comentarios": [
+     {
+      "usuario": "rcacau",
+      "texto": "Benício pode deixar eu cobrar umas faltas de vez em quando.. só para variar heim.. rsrrs",
+      "curtidas": 1,
+      "chave": "cacau"
+     },
+     {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Eu e o cacau vamos revezar assim uma vez de cada batendo cada um, por exemplo a próxima falta ele bate",
+      "curtidas": 0,
+      "chave": "benício"
+     },
+     {
+      "usuario": "eudes_andre03",
+      "texto": "Novo terno de preferência amarelo",
+      "curtidas": 0,
+      "chave": "eudes"
+     }
+    ]
+   }
+  ]
+ }
+}
