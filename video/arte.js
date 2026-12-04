@@ -252,6 +252,9 @@ function pessoa(p, t = 0, { x = 0, y = 0, s = 1, espelho = false, fase = 0 } = {
     <text y="${py + 13}" text-anchor="middle" font-family="Anton" font-size="12" textLength="${pw - 8}" lengthAdjust="spacingAndGlyphs" fill="${OUT}">${esc(p.patrocinio)}</text>`; }
   if (p.barriga) s1 += `<path d="M${-tw * 0.42},${topo + tronco * 0.5} Q0,${topo + tronco + 6} ${tw * 0.42},${topo + tronco * 0.5}" fill="none" stroke="${OUT}" stroke-width="4" opacity=".4"/>`;
 
+  // braçadeira de capitão: faixa amarela com "C" na manga esquerda (por cima da camisa, sempre visível)
+  if (p.capitao) s1 += `<g transform="translate(${-tw / 2 + 4} ${topo + 30}) rotate(-8)"><rect x="-14" y="-17" width="30" height="34" rx="5" fill="#ffd60a" stroke="${OUT}" stroke-width="4"/>
+    <text x="1" y="10" text-anchor="middle" font-family="Anton" font-size="26" fill="${OUT}">C</text></g>`;
   // pomponetes: pompom em cada mão
   if (p.pompons) for (const [mx, my] of maos) {
     for (let i = 0; i < 9; i++) { const a = i * 0.7; s1 += `<circle cx="${(mx + Math.cos(a) * 16).toFixed(1)}" cy="${(my + Math.sin(a) * 16).toFixed(1)}" r="15" fill="${OUT}"/>`; }
@@ -396,7 +399,7 @@ function jogador(numero, estado, extra = {}) {
   })();
   const uniforme = estado.estrutura.uniforme === 'novo';
   const remendos = uniforme && !!estado.estrutura.uniforme_remendado;
-  return { ...base, numero, ...(uniforme ? { camisa: CORES.vinho, listra: CORES.amarelo, calcao: '#fff', meiao: CORES.vinho, remendos } : {}),
+  return { ...base, numero, capitao: (estado.clube || {}).capitao === String(numero), ...(uniforme ? { camisa: CORES.vinho, listra: CORES.amarelo, calcao: '#fff', meiao: CORES.vinho, remendos } : {}),
     ...(uniforme && estado.estrutura.patrocinio ? { patrocinio: estado.estrutura.patrocinio } : {}),
     ...(base.luvas && uniforme ? { camisa: CORES.amarelo, listra: CORES.vinho, calcao: CORES.vinho, meiao: CORES.amarelo, corLuva: '#fff' } : {}), ...extra };
 }

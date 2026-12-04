@@ -1,0 +1,152 @@
+{
+  "dia": 28,
+  "seguidores_ontem": 628,
+  "seguidores_hoje": 633,
+  "post_anterior": {
+    "id": "17994846375077099",
+    "caption": "DIA 27 do Poeira FC ⚽\n\nO que a gente faz agora? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+    "comments_count": 8,
+    "like_count": 44,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgewkNnCtaG/",
+    "timestamp": "2026-12-03T09:02:30+0000"
+  },
+  "curtidas": 44,
+  "receita_curtidas": 44,
+  "caixa_atual": 7757.0,
+  "caixa_com_curtidas": 7801.0,
+  "top_comentarios": [
+    {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Estou sem a faixa de capitão e meu número está o 11 mais eu quero o número 7",
+      "curtidas": 2,
+      "id": "18133553303509231",
+      "timestamp": "2026-12-03T09:56:25+0000"
+    },
+    {
+      "usuario": "murilo_siqueira1983",
+      "texto": "E a arquibancada que estava sendo construída, não vai ficar pronto não?",
+      "curtidas": 1,
+      "id": "18135206851686381",
+      "timestamp": "2026-12-03T10:41:40+0000"
+    },
+    {
+      "usuario": "ronaldfreitas001",
+      "texto": "Se precisar de lateral esquerdo pode me chamar 👍🏼",
+      "curtidas": 0,
+      "id": "18147610636614987",
+      "timestamp": "2026-12-03T09:39:51+0000"
+    },
+    {
+      "usuario": "zehdejesus",
+      "texto": "Já podermos aumentar as placas de publicidade",
+      "curtidas": 0,
+      "id": "17919082548509598",
+      "timestamp": "2026-12-03T09:55:35+0000"
+    },
+    {
+      "usuario": "rcacau",
+      "texto": "Bora pensar numa escolinha de futebol pra molecada... Gerar novos craques....",
+      "curtidas": 0,
+      "id": "18441529339199970",
+      "timestamp": "2026-12-03T10:48:00+0000"
+    },
+    {
+      "usuario": "ferreira__sallys_",
+      "texto": "Quero entrar nesse clube como meia e cobrador oficial de pênalti 🔥",
+      "curtidas": 0,
+      "id": "17971471344200051",
+      "timestamp": "2026-12-03T11:24:59+0000"
+    }
+  ],
+  "avaliacao_comentarios": [
+    {
+      "indice": 0,
+      "usuario": "beniciocarmocarvalho",
+      "curtidas": 2,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 1,
+      "usuario": "murilo_siqueira1983",
+      "curtidas": 1,
+      "viavel": true,
+      "acoes": [
+        "arquibancada"
+      ],
+      "custo": 1200.0,
+      "motivo": null,
+      "revisar": false
+    },
+    {
+      "indice": 2,
+      "usuario": "ronaldfreitas001",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 3,
+      "usuario": "zehdejesus",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 4,
+      "usuario": "rcacau",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 5,
+      "usuario": "ferreira__sallys_",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "jogador novo só pela peneira",
+      "revisar": false
+    }
+  ],
+  "enquetes": [],
+  "decisao": {
+    "comentario": 1,
+    "acoes": [
+      "arquibancada"
+    ],
+    "titulo": "Arquibancada nova",
+    "interpretacao": "Arquibancada nova: mais mil e quinhentos lugares pra torcida.",
+    "custo": 1200,
+    "efeitos": {
+      "estrutura.capacidade": "+1500",
+      "estrutura.arquibancada": "arquibancada de madeira"
+    },
+    "automatica": true
+  },
+  "encerrar_enquetes": [],
+  "nova_enquete": null,
+  "proxima_decisao": {
+    "pergunta": "O que a gente faz agora?",
+    "opcoes": [
+      "Bolas novas?",
+      "Técnico de verdade?",
+      "Outra ideia?"
+    ]
+  }
+}
