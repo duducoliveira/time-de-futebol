@@ -110,11 +110,35 @@
   "encerrar_enquetes": [],
   "nova_enquete": null,
   "proxima_decisao": {
-    "pergunta": "O que a gente faz agora?",
+    "pergunta": "Setor da organizada Empoeirados, sede social com quadra ou outra ideia?",
     "opcoes": [
-      "Técnico de verdade?",
-      "Bolas novas?",
-      "Outra ideia?"
+      "Setor Empoeirados",
+      "Sede social",
+      "Sua ideia aqui?"
+    ]
+  },
+  "tema": "A PROMESSA DO CAPITÃO",
+  "tema_falado": "a promessa do capitão",
+  "historia": {
+    "comentarios": [
+      {
+        "narracao": "O capitão Benício prometeu: pelo menos um gol dele por partida! E o Rod pediu sede social com quadra, churrasqueira e piscina de três mil litros. A Cida respondeu: piscina, só se for o isopor de gelo do bar!",
+        "comentarios": [
+          {
+            "usuario": "beniciocarmocarvalho",
+            "texto": "Eu como jogador e capitão do poeira FC venho aqui agradecer a todos os jogadores e torcedores por essa vitória de hoje. E venho prometer para a torcida que seremos campeões e eu serei artilheiro, pelo menos um gol meu por partida!!!!🔥🔥",
+            "curtidas": 2,
+            "chave": "benício",
+            "selo": "COMENTÁRIO MAIS CURTIDO"
+          },
+          {
+            "usuario": "rod_ro81",
+            "texto": "Sede social com quadra pra base treinar, uma churrasqueira pra comemorar os títulos e uma piscina de 3000 l pra garotada se refrescar.😂",
+            "curtidas": 2,
+            "chave": "rod"
+          }
+        ]
+      }
     ]
   }
 }
