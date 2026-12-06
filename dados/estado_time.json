@@ -1957,7 +1957,13 @@
           "Sua ideia aqui?"
         ]
       },
-      "post": null
+      "post": {
+        "buffer_id": "6b150a8cb4760ec00e557d9a",
+        "video": "https://raw.githubusercontent.com/duducoliveira/poeirafc-videos/main/dia-030.mp4",
+        "agendado_para": "2026-12-06T06:00-03:00",
+        "status": "scheduled",
+        "sem_aprovacao": true
+      }
     }
   ],
   "decisoes": [
