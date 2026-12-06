@@ -110,11 +110,45 @@
   "encerrar_enquetes": [],
   "nova_enquete": null,
   "proxima_decisao": {
-    "pergunta": "O que a gente faz agora?",
+    "pergunta": "Começa a obra da sede social já ou guarda pro sintético?",
     "opcoes": [
-      "Bolas novas?",
-      "Técnico de verdade?",
-      "Outra ideia?"
+      "Obra da sede já",
+      "Guardar pro sintético",
+      "Sua ideia aqui?"
+    ]
+  },
+  "tema": "A SEDE SOCIAL",
+  "tema_falado": "a sede social",
+  "piada": {
+    "alvo": "adversario",
+    "apelido": "Wi-Fi de Rodoviária"
+  },
+  "historia": {
+    "comentarios": [
+      {
+        "narracao": "A ideia mais curtida foi do Antônio: sede social com quadra e piscina, aberta pros sócios do bairro! A Cida já foi fazer o orçamento. O Murilo quer ser o líder da organizada: vaga aberta, Murilo, é só aparecer com o tambor! E o Cacau cobrou: cadê as minhas defesas? Hoje é dia de não tomar gol, Cacau!",
+        "comentarios": [
+          {
+            "usuario": "antoniecharlles",
+            "texto": "Sede social com quadra e piscina, podemos abrir um sócio torcedor para os moradores da cidade usarem e trazer mais dinheiro para o clube, e ainda vender ingresso para quem não for sócio.",
+            "curtidas": 2,
+            "chave": "antônio",
+            "selo": "COMENTÁRIO MAIS CURTIDO"
+          },
+          {
+            "usuario": "murilo_siqueira1983",
+            "texto": "Posso ser o líder da torcida organizada?",
+            "curtidas": 1,
+            "chave": "murilo"
+          },
+          {
+            "usuario": "rcacau",
+            "texto": "Cadê as minhas defesas no jogo... Não tomaria esse gol de cabeça não..... Bora mostrar a qualidade do goleiro tb",
+            "curtidas": 0,
+            "chave": "cacau"
+          }
+        ]
+      }
     ]
   }
 }
