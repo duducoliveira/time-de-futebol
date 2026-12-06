@@ -1,0 +1,120 @@
+{
+  "dia": 30,
+  "seguidores_ontem": 630,
+  "seguidores_hoje": 638,
+  "post_anterior": {
+    "id": "18106673438644938",
+    "caption": "DIA 29 do Poeira FC ⚽\n\nSetor da organizada Empoeirados, sede social com quadra ou outra ideia? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+    "comments_count": 5,
+    "like_count": 65,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dgj6E-BzUVy/",
+    "timestamp": "2026-12-05T09:01:05+0000"
+  },
+  "curtidas": 65,
+  "receita_curtidas": 65,
+  "caixa_atual": 11160.0,
+  "caixa_com_curtidas": 11225.0,
+  "top_comentarios": [
+    {
+      "usuario": "antoniecharlles",
+      "texto": "Sede social com quadra e piscina, podemos abrir um sócio torcedor para os moradores da cidade usarem e trazer mais dinheiro para o clube, e ainda vender ingresso para quem não for sócio.",
+      "curtidas": 2,
+      "id": "18138870598662160",
+      "timestamp": "2026-12-05T10:09:13+0000"
+    },
+    {
+      "usuario": "murilo_siqueira1983",
+      "texto": "Posso ser o líder da torcida organizada?",
+      "curtidas": 1,
+      "id": "18121756961045738",
+      "timestamp": "2026-12-05T10:45:22+0000"
+    },
+    {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Mesmo com a derrota venho aqui agradecer a todos os jogadores e os torcedores que compareceram no estádio 👏",
+      "curtidas": 0,
+      "id": "18038547890909299",
+      "timestamp": "2026-12-05T10:02:56+0000"
+    },
+    {
+      "usuario": "rcacau",
+      "texto": "Cadê as minhas defesas no jogo... Não tomaria esse gol de cabeça não..... Bora mostrar a qualidade do goleiro tb",
+      "curtidas": 0,
+      "id": "17932126860430447",
+      "timestamp": "2026-12-05T10:56:22+0000"
+    },
+    {
+      "usuario": "edivan_atlleta",
+      "texto": "Como volante vou deixar o lateral elevador correndo para o ataque direto e vou fazer gols de faltas !!!",
+      "curtidas": 0,
+      "id": "18363041293222611",
+      "timestamp": "2026-12-05T18:51:39+0000"
+    }
+  ],
+  "avaliacao_comentarios": [
+    {
+      "indice": 0,
+      "usuario": "antoniecharlles",
+      "curtidas": 2,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 1,
+      "usuario": "murilo_siqueira1983",
+      "curtidas": 1,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 2,
+      "usuario": "beniciocarmocarvalho",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 3,
+      "usuario": "rcacau",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 4,
+      "usuario": "edivan_atlleta",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "jogador novo só pela peneira",
+      "revisar": false
+    }
+  ],
+  "enquetes": [],
+  "decisao": null,
+  "encerrar_enquetes": [],
+  "nova_enquete": null,
+  "proxima_decisao": {
+    "pergunta": "O que a gente faz agora?",
+    "opcoes": [
+      "Bolas novas?",
+      "Técnico de verdade?",
+      "Outra ideia?"
+    ]
+  }
+}
