@@ -730,6 +730,16 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
                 e["estrutura"]["capacidade"] += obra.get("lugares", 1500)
                 e["estrutura"]["arquibancada_lateral"] = obra.get("lado", "esquerda")
                 est.evento(e, "Inauguração da arquibancada nova")
+        # obra da Sede Social (Dia 31): mesma conta da arquibancada; pronta, o sócio passa a 8% da torcida
+        obra_s = e["estrutura"].get("obra_sede")
+        if obra_s and dia > obra_s.get("inicio", dia):
+            obra_s["feitos"] = obra_s.get("feitos", 0) + 1
+            if obra_s["feitos"] >= obra_s.get("jogos", 3):
+                e["estrutura"].pop("obra_sede")
+                e["estrutura"]["sede_social"] = True
+                if e["estrutura"].get("socio_torcedor"):
+                    e["estrutura"]["socio_torcedor"]["pct"] = obra_s.get("socio_pct", 0.08)
+                est.evento(e, "Inauguração da Sede Social")
         # sócio-torcedor (Dia 16): a cada 7 dias, ~5% da torcida paga a mensalidade (R$ 10)
         socio = e["estrutura"].get("socio_torcedor")
         if socio and dia > socio.get("inicio", dia) and (dia - socio["inicio"]) % 7 == 0:

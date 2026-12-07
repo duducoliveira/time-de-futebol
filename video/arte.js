@@ -892,6 +892,7 @@ function sede(estrutura, { t = 0 } = {}) {
   const px = 52, py = base - fundo - 14;                     // profundidade do prédio (parede lateral)
   const predio = !!estrutura.vestiario_predio;
   let s = `<g opacity=".93">${bairro(1450, { xMin: -420, xMax: 1500 })}</g>`;
+  if (estrutura.obra_sede) s += obraSede(t, estrutura.obra_sede);   // no terreno atrás do muro, à esquerda do bar
   // muro dos vizinhos (plano de fundo), com sombra no pé
   s += `<rect x="-420" y="1452" width="${W + 840}" height="${fundo - 1452}" fill="#e3d5b8" stroke="${OUT}" stroke-width="4"/>
     <rect x="-420" y="1444" width="${W + 840}" height="12" fill="#cbb994" stroke="${OUT}" stroke-width="3"/>
@@ -959,6 +960,25 @@ function sede(estrutura, { t = 0 } = {}) {
     ${[0, 1, 2].map(i => `<rect x="${ex + 12 + i * 36}" y="${ey - 22}" width="18" height="38" rx="6" fill="#6a994e" stroke="${OUT}" stroke-width="3"/>`).join('')}`;
   // à noite a rua escurece (quem está na rua continua visível: tem poste de luz)
   return ceu(t) + s + (window._noite ? `<rect x="-2000" y="-2000" width="${W + 4000}" height="${H + 4000}" fill="#0b132b" opacity=".38"/>` : '');
+}
+
+// Obra da Sede Social (Dia 31): tapume de madeira na calçada, à direita do bar (atrás da barraca e do varal),
+// com a placa da obra, a betoneira e um monte de areia. Tapume de 2,2 m; cada jogo avança uma etapa
+// (as paredes de bloco aparecem por cima do tapume).
+function obraSede(t = 0, obra = {}) {
+  // prédio em construção no terreno atrás do muro (o muro cobre o pé): blocos, andaime e a placa da obra
+  const x0 = -150, x1 = 250, base = 1460, feitos = obra.feitos || 0, topo = base - m(1.9) - feitos * m(0.5);
+  let s = `<rect x="${x0}" y="${topo}" width="${x1 - x0}" height="${base - topo}" fill="#b0b7bd" stroke="${OUT}" stroke-width="5"/>
+    ${Array.from({ length: Math.ceil((base - topo) / 24) }, (_, i) => `<path d="M${x0 + 4},${topo + 24 * (i + 1)} H${x1 - 4}" stroke="#8d949a" stroke-width="2"/>`).join('')}
+    ${[x0 + 20, (x0 + x1) / 2, x1 - 20].map(x => `<path d="M${x},${base} V${topo - 60}" stroke="#6b4f2a" stroke-width="8"/>`).join('')}
+    <path d="M${x0 + 20},${topo - 10} H${x1 - 20} M${x0 + 20},${topo + 90} H${x1 - 20}" stroke="#6b4f2a" stroke-width="7"/>`;
+  s += `<g class="rotulo" transform="translate(0 150)"><rect x="${x0 + 40}" y="${topo - 170}" width="320" height="140" rx="8" fill="#fff" stroke="${OUT}" stroke-width="6"/>
+    <rect x="${x0 + 40}" y="${topo - 170}" width="320" height="42" fill="${CORES.vinho}" stroke="${OUT}" stroke-width="6"/>
+    <text x="${x0 + 200}" y="${topo - 137}" text-anchor="middle" font-family="Anton" font-size="30" fill="${CORES.amarelo}" letter-spacing="2">OBRA</text>
+    <text x="${x0 + 200}" y="${topo - 84}" text-anchor="middle" font-family="Anton" font-size="40" fill="${OUT}">SEDE SOCIAL</text>
+    <text x="${x0 + 200}" y="${topo - 46}" text-anchor="middle" font-family="Anton" font-size="22" fill="#555">QUADRA · PISCINA</text></g>
+    <path d="M${x0 + 120},${topo - 30} V${topo} M${x0 + 280},${topo - 30} V${topo}" stroke="${OUT}" stroke-width="6"/>`;
+  return s;
 }
 
 // Prédio do vestiário (à esquerda do bar, na calçada): térreo, porta da altura de uma pessoa, basculante
