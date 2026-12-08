@@ -606,6 +606,8 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
             tipo_lance = rng.choices(cand, weights=[pesos[x] for x in cand])[0]
             if decisivo.get("lance") and i == ultimo_nosso:   # ex.: o pênalti do goleiro artilheiro
                 tipo_lance = decisivo["lance"]
+            if (regra_jogo.get("lances") or {}).get(str(i + 1)):   # tipo de jogada fixo por gol (ex.: {"1": "cabeca"})
+                tipo_lance = regra_jogo["lances"][str(i + 1)]
             recentes.append(tipo_lance)
             del recentes[:-6]
             comem = [x for x in ["canto", "carrinho", "aviao", "monte"] if x not in e.get("comemoracoes_recentes", [])[-2:]]
