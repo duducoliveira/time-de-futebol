@@ -1,0 +1,252 @@
+{
+  "dia": 33,
+  "seguidores_ontem": 637,
+  "seguidores_hoje": 652,
+  "post_anterior": {
+    "id": "18201906277389464",
+    "caption": "DIA 32 do Poeira FC ⚽\n\nEscolinha da molecada na sede nova, já que tem até técnico, ou outra ideia? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+    "comments_count": 15,
+    "like_count": 110,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgroftUhXjs/",
+    "timestamp": "2026-12-08T09:01:51+0000"
+  },
+  "curtidas": 110,
+  "receita_curtidas": 110,
+  "caixa_atual": 12900.0,
+  "caixa_com_curtidas": 13010.0,
+  "top_comentarios": [
+    {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Próximo jogo vou fazer um gol de bicicleta",
+      "curtidas": 3,
+      "id": "18664192429009203",
+      "timestamp": "2026-12-08T10:27:31+0000"
+    },
+    {
+      "usuario": "antoniecharlles",
+      "texto": "Nosso goleiro não pega um pênalti em, tem q treinar pênalti! Todo jogo tem pênalti e não pegamos.",
+      "curtidas": 2,
+      "id": "18113656294932306",
+      "timestamp": "2026-12-08T09:59:18+0000"
+    },
+    {
+      "usuario": "breno.1st",
+      "texto": "quero uma vaga",
+      "curtidas": 0,
+      "id": "17897736480616673",
+      "timestamp": "2026-12-08T11:13:43+0000"
+    },
+    {
+      "usuario": "tiagobifanno",
+      "texto": "precisar de alguem pra aparar o gramado to aqui",
+      "curtidas": 0,
+      "id": "17944447551403927",
+      "timestamp": "2026-12-08T11:17:58+0000"
+    },
+    {
+      "usuario": "duarte47_",
+      "texto": "A escolinha vai ter uns 3 Garoto promissor que vai ficar profissional ,já é o dinheiro pra ajudar o clube com a multa deles , patamar alto kkk",
+      "curtidas": 0,
+      "id": "17916098142572224",
+      "timestamp": "2026-12-08T12:32:47+0000"
+    },
+    {
+      "usuario": "marques_alves09",
+      "texto": "Posso entrar na base?",
+      "curtidas": 0,
+      "id": "18133146659309049",
+      "timestamp": "2026-12-08T13:00:32+0000"
+    },
+    {
+      "usuario": "_guigs12",
+      "texto": "Acho que está na hora de melhorar o campo pq agora com a escolinha vai ter mais jogos no campo e pra pensar na saúde dos nossos jovens jogadores para nao se machucarem",
+      "curtidas": 0,
+      "id": "18110551052527958",
+      "timestamp": "2026-12-08T13:01:04+0000"
+    },
+    {
+      "usuario": "_cauasuarez",
+      "texto": "quero uma vaga",
+      "curtidas": 0,
+      "id": "18406777288200279",
+      "timestamp": "2026-12-08T13:19:41+0000"
+    },
+    {
+      "usuario": "bruno_ferreira__11",
+      "texto": "quero começar na base volante/meia pé esquerdo",
+      "curtidas": 0,
+      "id": "18131075380910836",
+      "timestamp": "2026-12-08T14:41:36+0000"
+    },
+    {
+      "usuario": "heitor_canti",
+      "texto": "Quero vaga",
+      "curtidas": 0,
+      "id": "17877144783640105",
+      "timestamp": "2026-12-09T00:31:06+0000"
+    }
+  ],
+  "avaliacao_comentarios": [
+    {
+      "indice": 0,
+      "usuario": "beniciocarmocarvalho",
+      "curtidas": 3,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 1,
+      "usuario": "antoniecharlles",
+      "curtidas": 2,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "jogador novo só pela peneira",
+      "revisar": false
+    },
+    {
+      "indice": 2,
+      "usuario": "breno.1st",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 3,
+      "usuario": "tiagobifanno",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "Grama no campo já foi feito",
+      "revisar": false
+    },
+    {
+      "indice": 4,
+      "usuario": "duarte47_",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 5,
+      "usuario": "marques_alves09",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 6,
+      "usuario": "_guigs12",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 7,
+      "usuario": "_cauasuarez",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 8,
+      "usuario": "bruno_ferreira__11",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "jogador novo só pela peneira",
+      "revisar": false
+    },
+    {
+      "indice": 9,
+      "usuario": "heitor_canti",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    }
+  ],
+  "enquetes": [],
+  "decisao": {
+    "comentario": null,
+    "acoes": [
+      "escolinha"
+    ],
+    "autor": "duarte47_",
+    "titulo": "Escolinha Poeirinha",
+    "interpretacao": "Abriu a Escolinha Poeirinha, de graça pra molecada: bolas pequenas, coletes e mini-traves. Técnico: o Duarte, voluntário. As aulas começam quando a sede ficar pronta.",
+    "custo": 500,
+    "efeitos": {
+      "estrutura.escolinha": {
+        "inicio": 33,
+        "nome": "Escolinha Poeirinha",
+        "tecnico": "Duarte",
+        "instagram": "duarte47_"
+      }
+    },
+    "narracao_obra": "Chegou tanto pedido de vaga na base que a Cida não teve dúvida: abriu a Escolinha Poeirinha, de graça pra molecada! Quinhentos reais em bola pequena, colete e mini-trave. O técnico é o Duarte, voluntário. As aulas começam quando a sede ficar pronta!"
+  },
+  "encerrar_enquetes": [],
+  "nova_enquete": null,
+  "proxima_decisao": {
+    "pergunta": "Treinador de goleiro pro Cacau pegar pênalti, como pediu o Antônio, ou outra ideia?",
+    "opcoes": [
+      "Treinador de goleiro",
+      "Sua ideia aqui?"
+    ]
+  },
+  "tema": "A ESCOLINHA",
+  "tema_falado": "a escolinha",
+  "historia": {
+    "comentarios": [
+      {
+        "narracao": "Ontem foi uma enxurrada: Breno, Marques, Cauã, Heitor, Bruno, todo mundo querendo vaga na base! O Antônio reclamou que o nosso goleiro não pega um pênalti. E o capitão prometeu: no próximo jogo, gol de bicicleta! Vamos ver, Benício!",
+        "comentarios": [
+          {
+            "usuario": "beniciocarmocarvalho",
+            "texto": "Próximo jogo vou fazer um gol de bicicleta",
+            "curtidas": 3,
+            "chave": "benício",
+            "selo": "COMENTÁRIO MAIS CURTIDO"
+          },
+          {
+            "usuario": "antoniecharlles",
+            "texto": "Nosso goleiro não pega um pênalti em, tem q treinar pênalti! Todo jogo tem pênalti e não pegamos.",
+            "curtidas": 2,
+            "chave": "antônio"
+          },
+          {
+            "usuario": "marques_alves09",
+            "texto": "Posso entrar na base?",
+            "curtidas": 0,
+            "chave": "marques"
+          }
+        ]
+      }
+    ]
+  }
+}
