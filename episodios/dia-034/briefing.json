@@ -176,28 +176,73 @@
     }
   ],
   "enquetes": [],
-  "decisao": {
-    "comentario": 4,
-    "acoes": [
-      "tecnico"
-    ],
-    "titulo": "Técnico de verdade",
-    "interpretacao": "Contratamos um técnico de verdade, com prancheta e tudo.",
-    "custo": 1200,
-    "efeitos": {
-      "estrutura.tecnico": true,
-      "clube.forca": "+5"
-    },
-    "automatica": true
-  },
+  "decisao": null,
   "encerrar_enquetes": [],
   "nova_enquete": null,
   "proxima_decisao": {
-    "pergunta": "O que a gente faz agora?",
+    "pergunta": "Treinador de goleiro e de bola aérea pro Cacau e pra zaga, como pediram o Antônio e o Felipe, ou outra ideia?",
     "opcoes": [
-      "Técnico de verdade?",
-      "Bolas novas?",
-      "Outra ideia?"
+      "Treinador de goleiro",
+      "Sua ideia aqui?"
+    ]
+  },
+  "tema": "A SEDE FICOU PRONTA",
+  "tema_falado": "a sede ficou pronta",
+  "piada": null,
+  "historia": {
+    "comentarios": [
+      {
+        "narracao": "O capitão prometeu de novo: um gol por jogo e o próximo de bicicleta! O Cacau cobrou a zaga nas bolas aéreas, o Felipe disse que goleiro nosso não pega nada... e teve gente querendo ser 'investidor' pra jogador tomar cartão. A Cida já avisou: aqui não, rapaz!",
+        "comentarios": [
+          {
+            "usuario": "beniciocarmocarvalho",
+            "texto": "Prometo que seremos campeões comigo sendo artilheiro, próximo gol meu é de bicicleta, um gol por partida no mínimo",
+            "curtidas": 2,
+            "chave": "benício",
+            "selo": "COMENTÁRIO MAIS CURTIDO"
+          },
+          {
+            "usuario": "rcacau",
+            "texto": "Temos que treinar a defesa nessas bolas aéreas.. todo jogo tem uma dessas e a zaga perde...",
+            "curtidas": 2,
+            "chave": "cacau"
+          },
+          {
+            "usuario": "felipe.sousaaaa",
+            "texto": "Os goleiros não faz nenhuma defesa, todo chute que vai no gol é gol.",
+            "curtidas": 0,
+            "chave": "felipe"
+          },
+          {
+            "usuario": "to_in_shock",
+            "texto": "Quero ser o \"investidor\" e fazer um dos jogadores tomar um cartão para faturarmos.",
+            "curtidas": 0,
+            "chave": "investidor"
+          }
+        ]
+      }
+    ],
+    "depois_jogo": [
+      {
+        "tipo": "obra",
+        "narracao": "E na volta pra casa, surpresa: a Sede Social ficou pronta! Quadra, piscininha e a bandeira do Poeira no telhado. Agora ser sócio vale mais a pena, e a escolinha do Duarte já tem onde treinar!",
+        "texto_tela": [
+          "SEDE SOCIAL PRONTA!"
+        ],
+        "dados": {
+          "local": null,
+          "acoes": [
+            "sede_pronta"
+          ],
+          "custo": 0,
+          "estrutura_mais": {
+            "sede_social": true
+          },
+          "estrutura_menos": [
+            "obra_sede"
+          ]
+        }
+      }
     ]
   }
 }

@@ -975,8 +975,8 @@ function sedePronta(t = 0) {
     <path d="M${x0 + 4},${topo + m(2.8)} H${x1 - 4}" stroke="#d8c39c" stroke-width="5"/>`;
   [topo + 150, topo + 150 + m(2.8)].forEach(y => [x0 + 40, x0 + 160, x0 + 280].forEach(x =>
     s += `<rect x="${x}" y="${y}" width="80" height="80" fill="#8ecae6" stroke="${OUT}" stroke-width="5"/><path d="M${x + 40},${y} V${y + 80}" stroke="${OUT}" stroke-width="3"/>`));
-  s += `<g class="rotulo"><rect x="${cx - 160}" y="${topo + 34}" width="320" height="76" rx="10" fill="${CORES.amarelo}" stroke="${OUT}" stroke-width="6"/>
-    <text x="${cx}" y="${topo + 90}" text-anchor="middle" font-family="Anton" font-size="50" fill="${CORES.vinho}">SEDE SOCIAL</text></g>
+  s += `<g class="rotulo"><rect x="${cx - 140}" y="${topo + 572}" width="280" height="52" rx="8" fill="${CORES.amarelo}" stroke="${OUT}" stroke-width="5"/>
+    <text x="${cx}" y="${topo + 612}" text-anchor="middle" font-family="Anton" font-size="38" fill="${CORES.vinho}">SEDE SOCIAL</text></g>
     <path d="M${x1 - 40},${topo - 26} V${topo - 150}" stroke="${OUT}" stroke-width="6"/>
     <path d="M${x1 - 40},${topo - 150} q30,${(Math.sin(t * 4) * 8).toFixed(1)} 70,0 v44 q-40,${(Math.sin(t * 4 + 1) * 8).toFixed(1)} -70,0Z" fill="${CORES.vinho}" stroke="${OUT}" stroke-width="4"/>
     <rect x="${x1 - 40}" y="${topo - 132}" width="70" height="10" fill="${CORES.amarelo}"/>`;
