@@ -892,7 +892,8 @@ function sede(estrutura, { t = 0 } = {}) {
   const px = 52, py = base - fundo - 14;                     // profundidade do prédio (parede lateral)
   const predio = !!estrutura.vestiario_predio;
   let s = `<g opacity=".93">${bairro(1450, { xMin: -420, xMax: 1500 })}</g>`;
-  if (estrutura.obra_sede) s += obraSede(t, estrutura.obra_sede);   // no terreno atrás do muro, à esquerda do bar
+  if (estrutura.obra_sede) s += obraSede(t, estrutura.obra_sede);
+  else if (estrutura.sede_social) s += sedePronta(t);   // no terreno atrás do muro, à esquerda do bar
   // muro dos vizinhos (plano de fundo), com sombra no pé
   s += `<rect x="-420" y="1452" width="${W + 840}" height="${fundo - 1452}" fill="#e3d5b8" stroke="${OUT}" stroke-width="4"/>
     <rect x="-420" y="1444" width="${W + 840}" height="12" fill="#cbb994" stroke="${OUT}" stroke-width="3"/>
@@ -965,6 +966,23 @@ function sede(estrutura, { t = 0 } = {}) {
 // Obra da Sede Social (Dia 31): tapume de madeira na calçada, à direita do bar (atrás da barraca e do varal),
 // com a placa da obra, a betoneira e um monte de areia. Tapume de 2,2 m; cada jogo avança uma etapa
 // (as paredes de bloco aparecem por cima do tapume).
+// Sede Social pronta (Dia 34): prédio de dois andares no terreno atrás do muro (à esquerda do bar), com a
+// placa SEDE SOCIAL, janelas e a bandeira do Poeira no telhado. O muro cobre o pé do prédio.
+function sedePronta(t = 0) {
+  const x0 = -150, x1 = 250, base = 1460, topo = base - m(5.6), cx = (x0 + x1) / 2;
+  let s = `<rect x="${x0}" y="${topo}" width="${x1 - x0}" height="${base - topo}" fill="#f4e3c3" stroke="${OUT}" stroke-width="6"/>
+    <path d="M${x0 - 14},${topo + 6} L${x0},${topo - 26} H${x1} L${x1 + 14},${topo + 6}Z" fill="${CORES.vinho}" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M${x0 + 4},${topo + m(2.8)} H${x1 - 4}" stroke="#d8c39c" stroke-width="5"/>`;
+  [topo + 150, topo + 150 + m(2.8)].forEach(y => [x0 + 40, x0 + 160, x0 + 280].forEach(x =>
+    s += `<rect x="${x}" y="${y}" width="80" height="80" fill="#8ecae6" stroke="${OUT}" stroke-width="5"/><path d="M${x + 40},${y} V${y + 80}" stroke="${OUT}" stroke-width="3"/>`));
+  s += `<g class="rotulo"><rect x="${cx - 160}" y="${topo + 34}" width="320" height="76" rx="10" fill="${CORES.amarelo}" stroke="${OUT}" stroke-width="6"/>
+    <text x="${cx}" y="${topo + 90}" text-anchor="middle" font-family="Anton" font-size="50" fill="${CORES.vinho}">SEDE SOCIAL</text></g>
+    <path d="M${x1 - 40},${topo - 26} V${topo - 150}" stroke="${OUT}" stroke-width="6"/>
+    <path d="M${x1 - 40},${topo - 150} q30,${(Math.sin(t * 4) * 8).toFixed(1)} 70,0 v44 q-40,${(Math.sin(t * 4 + 1) * 8).toFixed(1)} -70,0Z" fill="${CORES.vinho}" stroke="${OUT}" stroke-width="4"/>
+    <rect x="${x1 - 40}" y="${topo - 132}" width="70" height="10" fill="${CORES.amarelo}"/>`;
+  return s;
+}
+
 function obraSede(t = 0, obra = {}) {
   // prédio em construção no terreno atrás do muro (o muro cobre o pé): blocos, andaime e a placa da obra
   const x0 = -150, x1 = 250, base = 1460, feitos = obra.feitos || 0, topo = base - m(1.9) - feitos * m(0.5);

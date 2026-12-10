@@ -335,7 +335,13 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
         narracao = narracao.replace(nome, falado).replace(nome.upper(), falado.upper())
         dados.setdefault("hud", {"torcida": e["torcida"]["seguidores"], "caixa": e["caixa"]})
         dados.setdefault("estrutura", copy.deepcopy(e["estrutura"]))  # o clube como está NESTA cena
-        if local_jogo and "local" not in dados:  # cenas do jogo fora: cenário do dono da casa
+        if "estrutura_mais" in dados:  # ex.: inauguração mostrada antes da conta do fim do dia
+            dados["estrutura"] = {**{k: v for k, v in dados["estrutura"].items() if k not in dados.get("estrutura_menos", [])},
+                                  **dados.pop("estrutura_mais")}
+            dados.pop("estrutura_menos", None)
+        if dados.get("local", 0) is None:  # cena na sede durante um jogo fora
+            dados.pop("local")
+        elif local_jogo and "local" not in dados:  # cenas do jogo fora: cenário do dono da casa
             dados = {**dados, "local": dict(local_jogo)}
         cenas.append({"id": f"{len(cenas) + 1:02d}-{tipo}", "tipo": tipo, "narracao": narracao,
                       "texto_tela": [t for t in (tela or []) if t], "dados": dados})

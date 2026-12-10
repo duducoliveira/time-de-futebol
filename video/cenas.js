@@ -198,7 +198,7 @@ const TIPOS = {
     s += pop(t, 0.1, W / 2, 330, pilula(c.texto_tela[0] || '', { tam: 52, bg: '#2e8b57', rot: -2 }));
     if (c.texto_tela[1]) s += pop(t, virada + 0.1, W / 2, 580, texto(c.texto_tela[1], { tam: 110, cor: '#e63946', bw: 16 }));
     const [px, py] = noCampo ? [260, 1830] : [W / 2, 820];  // na sede, o painel vai pro céu (embaixo tem gente e varal)
-    s += pop(t, virada + 0.6, px, py, `<g transform="scale(.55)">${painelCaixa(c.dados.caixa, E.moeda, 'SOBROU')}</g>`);
+    if (c.dados.caixa != null) s += pop(t, virada + 0.6, px, py, `<g transform="scale(.55)">${painelCaixa(c.dados.caixa, E.moeda, 'SOBROU')}</g>`);
     return s;
   },
   enquete_resultado(t, d, c, E) {
