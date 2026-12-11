@@ -237,8 +237,11 @@ const TIPOS = {
     const sg = n => n === NOME(E) ? E.clube.sigla : sigla(n);
     const placarAntes = dd.nosso ? (dd.mandante === NOME(E) ? [dd.placar[0] - 1, dd.placar[1]] : [dd.placar[0], dd.placar[1] - 1])
       : (dd.mandante === NOME(E) ? [dd.placar[0], dd.placar[1] - 1] : [dd.placar[0] - 1, dd.placar[1]]);
-    const pl = t < T.entra ? placarAntes : dd.placar;
-    if (dd.nosso) {
+    const pl = dd.defesa ? dd.placar : t < T.entra ? placarAntes : dd.placar;
+    if (dd.defesa) {
+      s += pop(t, T.entra, W / 2, 640, tituloGrande('DEFENDEU!', { tam: 150, cor: CORES.amarelo, rot: -5 }));
+      if (dd.autor) s += pop(t, T.entra + 0.9, W / 2, 800, pilula(dd.autor.toUpperCase(), { tam: 54, bg: CORES.vinho, rot: 2 }));
+    } else if (dd.nosso) {
       s += pop(t, T.entra, W / 2, 640, tituloGrande(dd.lance_tipo === 'contra' ? 'GOL CONTRA!' : 'GOOOOL!', { tam: dd.lance_tipo === 'contra' ? 130 : 170, cor: CORES.amarelo, rot: -5 }));
       if (dd.autor && dd.lance_tipo !== 'contra') s += pop(t, T.entra + 0.9, W / 2, 800, pilula(dd.autor.toUpperCase(), { tam: 54, bg: CORES.vinho, rot: 2 }));
     } else {

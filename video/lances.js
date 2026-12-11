@@ -133,7 +133,15 @@ function coreografia(E, dd, T) {
       a.devagar = false; }); }
   // goleiro: no meio do gol, 0,5 m à frente da linha; pula para o lado errado (no pênalti, bem na hora do chute)
   const ladoErrado = alvo[1] > yG ? -1 : 1;
-  const goleiro = { vis: nosso ? visAdv(adv, 1, { luvas: true, camisa: '#495057', listra: null }) : jogador('1', E), x: at(0.5), y: yG, dir, salta: T.chute + (tp === 'penalti' ? 0 : tp === 'contra' ? 0.25 : 0.12), lado: ladoErrado };
+  const goleiro = { vis: nosso ? visAdv(adv, 1, { luvas: true, camisa: '#495057', listra: null }) : jogador(dd.goleiro_numero || '1', E), x: at(0.5), y: yG, dir, salta: T.chute + (tp === 'penalti' ? 0 : tp === 'contra' ? 0.25 : 0.12), lado: ladoErrado };
+  if (dd.defesa) {
+    // DEFESA: o goleiro voa para o lado CERTO, a bola bate na luva e sai pela linha de fundo (escanteio)
+    goleiro.lado = -ladoErrado; goleiro.salta = T.chute - 0.05; goleiro.defesa = true;
+    const mao = [at(0.4), yG + goleiro.lado * 2.1 * TV.P, m(0.7)], fora = [at(-2.5), yG + goleiro.lado * 7.5 * TV.P, m(0.4)];
+    const bolaAntes = bola, tm = T.chute + 0.35;
+    bola = t => t < T.chute ? bolaAntes(t) : t < tm ? voo(t, T.chute, tm, bolaAntes(T.chute), mao, m(0.2)) : voo(t, tm, tm + 0.9, mao, fora, m(1.2));
+    A.forEach(a => { a.festa = false; });
+  }
   // no close da comemoração ninguém fica colado no autor: quem terminaria a menos de 2,6 m dele se afasta para o lado
   { const autorA = A.find(a => a.autor) || A[0], fx = autorA.pts[autorA.pts.length - 1][1], folga = tvM(2.6);
     A.forEach(a => { if (a === autorA || a.festeiro) return; const ult = a.pts[a.pts.length - 1];
@@ -178,7 +186,7 @@ function lanceGolV2(t, E, c) {
   const eio = k => k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
   // companheiros: os dois figurantes do time que marcou mais perto do herói (gente que já estava em campo, sem
   // número repetido). No "monte" chegam logo e abraçam; nas outras comemorações chegam depois e festejam ao lado.
-  const heroi = fest || (aut.contra ? null : aut), monte = (dd.comemoracao || 'canto') === 'monte';
+  const heroi = dd.defesa ? null : fest || (aut.contra ? null : aut), monte = (dd.comemoracao || 'canto') === 'monte';
   const fimH = heroi ? heroi.pts[heroi.pts.length - 1] : null;
   const comp = heroi ? C.A.filter(a => a.festa).sort((a, b) => Math.abs(a.pts.at(-1)[1] - fimH[1]) - Math.abs(b.pts.at(-1)[1] - fimH[1])).slice(0, 2) : [];
   const tHeroi = ent + (fest ? 2.2 : 0) + (monte ? 0.4 : 2.2), perto = monte ? tvM(0.5) : tvM(1.1);
@@ -193,6 +201,7 @@ function lanceGolV2(t, E, c) {
   if (t > ent + 0.2) {
     const [c0, z0] = segue(ent), k = easeOut(clamp((t - ent - 0.2) / 1.4));
     let [ax, ay] = trajeto(aut.pts, t);
+    if (dd.defesa) { const g0 = C.goleiro; ax = g0.x; ay = g0.y + g0.lado * 2 * TV.P; }
     if (fest) { const k2 = eio(clamp((t - ent - 1.9) / 1.1)), [fx, fy] = trajeto(fest.pts, t); ax += (fx - ax) * k2; ay += (fy - ay) * k2; }
     cam = c0 + (ax - c0) * k; z = mixLog(z0, 2.2, k);
     const yW0 = TV.yMeio - 3 * TV.P;
@@ -209,7 +218,8 @@ function lanceGolV2(t, E, c) {
   // goleiro (o mergulho é de ~2 m para o lado)
   const g = C.goleiro, kg = easeOut(clamp((t - g.salta) / 0.35));
   const gy = g.y + g.lado * 2 * TV.P * kg, gx = g.x;
-  camadas.push([gy, () => { const [sx, sy] = tvP(gx, gy, cam, Math.sin(kg * Math.PI) * m(0.4)); return `<g transform="translate(${sx} ${sy}) rotate(${-g.dir * g.lado * 75 * kg})">${pessoa({ ...g.vis, pose: 'comemora', expr: 'surpreso' }, t, { s: tvK(gy) }).replace(/class="rosto" /g, '')}</g>`; }]);
+  const levanta = g.defesa ? easeOut(clamp((t - ent - 0.9) / 0.6)) : 0;   // na defesa, o goleiro levanta e vibra
+  camadas.push([gy, () => { const [sx, sy] = tvP(gx, gy, cam, Math.sin(kg * Math.PI) * m(0.4) * (1 - levanta)); return `<g transform="translate(${sx} ${sy}) rotate(${-g.dir * g.lado * 75 * kg * (1 - levanta)})">${pessoa({ ...g.vis, pose: 'comemora', expr: g.defesa ? (t > ent ? 'feliz' : 'serio') : 'surpreso' }, t, { s: tvK(gy) }).replace(/class="rosto" /g, '')}</g>`; }]);
   // atores
   C.A.forEach((a, i) => {
     let [x, y] = trajeto(a.pts, t);
@@ -222,7 +232,7 @@ function lanceGolV2(t, E, c) {
     const pulo = a.pulo && t > a.pulo[0] && t < a.pulo[1] ? Math.sin((t - a.pulo[0]) / (a.pulo[1] - a.pulo[0]) * Math.PI) * m(0.4) : 0;
     const caiu = a.cai && t > a.cai;
     let pose = null, rot = 0;
-    if (a === aut && a.contra && t > ent) pose = 'normal';
+    if (a === aut && (a.contra || dd.defesa) && t > ent) pose = 'normal';
     else if ((a === aut || a === fest) && t > ent + (a === fest ? 0.3 : 0)) {
       if (tipoCom === 'aviao') pose = 'aviao';
       else if (tipoCom === 'carrinho' && pc > 0.6) { pose = 'comemora'; rot = -C.dir * 18; }
@@ -233,7 +243,7 @@ function lanceGolV2(t, E, c) {
     // parado quando a trajetória não anda (barreira, quem espera o pênalti)
     const [x2, y2] = trajeto(a.pts, t + 0.05), anda = Math.hypot(x2 - x, y2 - y) > 1.5;
     const correndo = !pose && anda && !a.barreira && !(a.figurante && a.devagar);
-    const vis = a.contra && t > ent ? { ...a.vis, expr: 'triste' } : a.vis;
+    const vis = (a.contra || (dd.defesa && a === aut)) && t > ent ? { ...a.vis, expr: 'triste' } : a.vis;
     camadas.push([y, () => {
       const [sx, sy] = tvP(x, y, cam, pulo + (tipoCom === 'carrinho' && (a === aut || a === fest) && t > ent ? -10 : 0));
       if (sx < TV_X0 || sx > TV_X1) return '';
@@ -245,7 +255,7 @@ function lanceGolV2(t, E, c) {
   camadas.push([by, () => tvBola(bx, by, cam, bh)]);
   camadas.sort((a, b) => a[0] - b[0]);
   // a trave entra na ordem de profundidade: poste de lá atrás de quem está na frente dele
-  const trave = tvTrave(C.golX, cam, C.dir, t, { balanco: t > ent ? Math.max(0, 1 - (t - ent) * 2) * Math.sin((t - ent) * 30) : 0 });
+  const trave = tvTrave(C.golX, cam, C.dir, t, { balanco: t > ent && !dd.defesa ? Math.max(0, 1 - (t - ent) * 2) * Math.sin((t - ent) * 30) : 0 });
   mundo += trave + camadas.map(k => k[1]()).join('');
   mundo += tvLateralLeste(E.estrutura, cam, t);
   s += `<g transform="translate(${W / 2} ${yS.toFixed(1)}) scale(${z.toFixed(4)}) translate(${-W / 2} ${(-yW).toFixed(1)})">${mundo}</g>`;

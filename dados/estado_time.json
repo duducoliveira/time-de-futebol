@@ -13,8 +13,8 @@
     "piada_estadio": "E quando venta, você entende o nome do time.",
     "capitao": "7"
   },
-  "dia": 34,
-  "caixa": 16347.0,
+  "dia": 35,
+  "caixa": 20292.0,
   "moeda": "R$",
   "regras": {
     "por_curtida": 1,
@@ -26,7 +26,7 @@
     "placas_por_jogo": 300
   },
   "torcida": {
-    "seguidores": 668,
+    "seguidores": 678,
     "historico": [
       {
         "dia": 1,
@@ -197,6 +197,11 @@
         "dia": 34,
         "seguidores": 668,
         "data": "2026-12-10T07:03:35+00:00"
+      },
+      {
+        "dia": 35,
+        "seguidores": 678,
+        "data": "2026-12-11T07:03:05+00:00"
       }
     ]
   },
@@ -422,7 +427,8 @@
     "77": {
       "nome": "Foguete",
       "posicao": "PD",
-      "traco": "o mais rápido do bairro; não tem freio"
+      "traco": "o mais rápido do bairro; não tem freio",
+      "apelido": "Motoboy"
     },
     "20": {
       "nome": "Cacau",
@@ -454,7 +460,7 @@
   },
   "liga": {
     "nome": "Segunda Divisão da Várzea",
-    "rodada": 12,
+    "rodada": 13,
     "roteiro": {
       "2": {
         "sequencia": "N",
@@ -570,6 +576,15 @@
           "artilheiro": "Benício",
           "lance": "drible",
           "grito": "[shouting] GOOOOOOL! [excited] Nada de bicicleta, mas a promessa tá cumprida! BENÍCIO, aos {m}! Virou: dois a um!"
+        }
+      },
+      "13": {
+        "sequencia": "N",
+        "ultimo_gol_a_partir_do_minuto": 86,
+        "gol_decisivo": {
+          "artilheiro": "Benício",
+          "lance": "falta",
+          "grito": "[shouting] GOOOOOOL! [excited] No ângulo! BENÍCIO, aos {m}! O Cacau segurou lá atrás e o capitão resolveu na frente: um a zero!"
         }
       }
     },
@@ -1732,6 +1747,87 @@
           }
         ],
         "rodada": 12
+      },
+      {
+        "mandante": "Imperial do Morro Alto",
+        "visitante": "Ponte Velha FC",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "gols": [
+          {
+            "minuto": 7,
+            "time": "Imperial do Morro Alto"
+          },
+          {
+            "minuto": 48,
+            "time": "Imperial do Morro Alto"
+          }
+        ],
+        "rodada": 13
+      },
+      {
+        "mandante": "Asa Delta da Pedreira",
+        "visitante": "Fogareiro EC",
+        "gols_mandante": 3,
+        "gols_visitante": 2,
+        "gols": [
+          {
+            "minuto": 17,
+            "time": "Asa Delta da Pedreira"
+          },
+          {
+            "minuto": 42,
+            "time": "Fogareiro EC"
+          },
+          {
+            "minuto": 58,
+            "time": "Fogareiro EC"
+          },
+          {
+            "minuto": 71,
+            "time": "Asa Delta da Pedreira"
+          },
+          {
+            "minuto": 76,
+            "time": "Asa Delta da Pedreira"
+          }
+        ],
+        "rodada": 13
+      },
+      {
+        "mandante": "Esporte Clube Fumaça",
+        "visitante": "Cerâmica Paulistinha",
+        "gols_mandante": 0,
+        "gols_visitante": 0,
+        "gols": [],
+        "rodada": 13
+      },
+      {
+        "mandante": "Poeira FC",
+        "visitante": "Mecânica Bigode FC",
+        "gols": [
+          {
+            "minuto": 87,
+            "time": "Poeira FC",
+            "autor": "Benício"
+          }
+        ],
+        "gols_mandante": 1,
+        "gols_visitante": 0,
+        "rodada": 13
+      },
+      {
+        "mandante": "Unidos da Ladeira",
+        "visitante": "Sport Club Rodoviária",
+        "gols_mandante": 1,
+        "gols_visitante": 0,
+        "gols": [
+          {
+            "minuto": 3,
+            "time": "Unidos da Ladeira"
+          }
+        ],
+        "rodada": 13
       }
     ],
     "rival": {
@@ -1742,123 +1838,123 @@
     "tabela": [
       {
         "time": "Poeira FC",
-        "j": 12,
-        "v": 8,
+        "j": 13,
+        "v": 9,
         "e": 2,
         "d": 2,
-        "gp": 19,
+        "gp": 20,
         "gc": 11,
-        "pts": 26,
+        "pts": 29,
         "pos": 1,
-        "sg": 8
+        "sg": 9
       },
       {
         "time": "Imperial do Morro Alto",
-        "j": 12,
-        "v": 8,
+        "j": 13,
+        "v": 9,
         "e": 1,
         "d": 3,
-        "gp": 24,
+        "gp": 26,
         "gc": 12,
-        "pts": 25,
+        "pts": 28,
         "pos": 2,
-        "sg": 12
+        "sg": 14
       },
       {
         "time": "Sport Club Rodoviária",
-        "j": 12,
+        "j": 13,
         "v": 7,
         "e": 3,
-        "d": 2,
+        "d": 3,
         "gp": 22,
-        "gc": 11,
+        "gc": 12,
         "pts": 24,
         "pos": 3,
-        "sg": 11
+        "sg": 10
       },
       {
         "time": "Ponte Velha FC",
-        "j": 12,
+        "j": 13,
         "v": 6,
         "e": 2,
-        "d": 4,
+        "d": 5,
         "gp": 19,
-        "gc": 15,
+        "gc": 17,
         "pts": 20,
         "pos": 4,
-        "sg": 4
+        "sg": 2
       },
       {
         "time": "Cerâmica Paulistinha",
-        "j": 12,
+        "j": 13,
         "v": 5,
-        "e": 3,
+        "e": 4,
         "d": 4,
         "gp": 14,
         "gc": 12,
-        "pts": 18,
+        "pts": 19,
         "pos": 5,
         "sg": 2
       },
       {
-        "time": "Fogareiro EC",
-        "j": 12,
-        "v": 5,
+        "time": "Unidos da Ladeira",
+        "j": 13,
+        "v": 6,
         "e": 1,
         "d": 6,
-        "gp": 9,
-        "gc": 12,
-        "pts": 16,
+        "gp": 15,
+        "gc": 20,
+        "pts": 19,
         "pos": 6,
-        "sg": -3
+        "sg": -5
       },
       {
-        "time": "Unidos da Ladeira",
-        "j": 12,
+        "time": "Fogareiro EC",
+        "j": 13,
         "v": 5,
         "e": 1,
-        "d": 6,
-        "gp": 14,
-        "gc": 20,
+        "d": 7,
+        "gp": 11,
+        "gc": 15,
         "pts": 16,
         "pos": 7,
-        "sg": -6
+        "sg": -4
       },
       {
         "time": "Asa Delta da Pedreira",
-        "j": 12,
-        "v": 2,
+        "j": 13,
+        "v": 3,
         "e": 3,
         "d": 7,
-        "gp": 9,
-        "gc": 16,
-        "pts": 9,
+        "gp": 12,
+        "gc": 18,
+        "pts": 12,
         "pos": 8,
-        "sg": -7
-      },
-      {
-        "time": "Mecânica Bigode FC",
-        "j": 12,
-        "v": 2,
-        "e": 2,
-        "d": 8,
-        "gp": 8,
-        "gc": 20,
-        "pts": 8,
-        "pos": 9,
-        "sg": -12
+        "sg": -6
       },
       {
         "time": "Esporte Clube Fumaça",
-        "j": 12,
+        "j": 13,
         "v": 1,
-        "e": 4,
+        "e": 5,
         "d": 7,
         "gp": 10,
         "gc": 19,
-        "pts": 7,
-        "pos": 10,
+        "pts": 8,
+        "pos": 9,
         "sg": -9
+      },
+      {
+        "time": "Mecânica Bigode FC",
+        "j": 13,
+        "v": 2,
+        "e": 2,
+        "d": 9,
+        "gp": 8,
+        "gc": 21,
+        "pts": 8,
+        "pos": 10,
+        "sg": -13
       }
     ],
     "detalhes": {
@@ -2508,6 +2604,26 @@
         "buffer_id": "6b1a5114ea9a707d394d136a",
         "video": "https://raw.githubusercontent.com/duducoliveira/poeirafc-videos/main/dia-034.mp4",
         "agendado_para": "2026-12-10T06:00-03:00",
+        "status": "scheduled",
+        "sem_aprovacao": true,
+        "id": "18137986495708496",
+        "permalink": "https://www.instagram.com/reel/DgwyHZ5gOpn/"
+      }
+    },
+    {
+      "dia": 35,
+      "data": "2026-12-11T07:03:05+00:00",
+      "proxima_decisao": {
+        "pergunta": "O bar da Cida vira o Restaurante Cida Poeira, como sugeriu o Rod, ou outra ideia?",
+        "opcoes": [
+          "Restaurante Cida Poeira",
+          "Sua ideia aqui?"
+        ]
+      },
+      "post": {
+        "buffer_id": "6b1ba2228bef3245b361853a",
+        "video": "https://raw.githubusercontent.com/duducoliveira/poeirafc-videos/main/dia-035.mp4",
+        "agendado_para": "2026-12-11T06:00-03:00",
         "status": "scheduled",
         "sem_aprovacao": true
       }
@@ -3408,6 +3524,42 @@
       "valor": 99,
       "descricao": "curtidas do dia 33",
       "saldo": 16347.0
+    },
+    {
+      "dia": 35,
+      "valor": 93,
+      "descricao": "curtidas do dia 34",
+      "saldo": 16440.0
+    },
+    {
+      "dia": 35,
+      "valor": 2034,
+      "descricao": "bilheteria rodada 13 (678 pagantes)",
+      "saldo": 18474.0
+    },
+    {
+      "dia": 35,
+      "valor": 678,
+      "descricao": "lanchonete rodada 13",
+      "saldo": 19152.0
+    },
+    {
+      "dia": 35,
+      "valor": 500,
+      "descricao": "varal de camisas rodada 13 (20 camisas)",
+      "saldo": 19652.0
+    },
+    {
+      "dia": 35,
+      "valor": 300,
+      "descricao": "placas de publicidade rodada 13",
+      "saldo": 19952.0
+    },
+    {
+      "dia": 35,
+      "valor": 340,
+      "descricao": "estacionamento rodada 13 (34 carros)",
+      "saldo": 20292.0
     }
   ],
   "linha_do_tempo": [
@@ -3728,9 +3880,17 @@
     {
       "dia": 34,
       "evento": "Inauguração da Sede Social"
+    },
+    {
+      "dia": 35,
+      "evento": "Foguete ganhou o apelido Motoboy"
+    },
+    {
+      "dia": 35,
+      "evento": "Rodada 13: Poeira FC 1 x 0 Mecânica Bigode FC (vitória)"
     }
   ],
-  "atualizado_em": "2026-12-10T07:03:35+00:00",
+  "atualizado_em": "2026-12-11T07:03:05+00:00",
   "piadas_usadas": [
     "Whisky do Paraguai",
     "Viagra em Idoso",
@@ -3761,7 +3921,8 @@
     "Ônibus de Domingo",
     "Portão Eletrônico",
     "Wi-Fi do Vizinho",
-    "Carrapato"
+    "Carrapato",
+    "Motoboy"
   ],
   "piadas_gol_usadas": [
     "A zaga parou pra ver. Literalmente parou.",
@@ -3770,31 +3931,31 @@
     "O Baixinho pulou. Pulou bonito. Mas pulou pro lado errado."
   ],
   "lances_recentes": [
-    "longe",
     "cabeca",
     "toque",
     "cabeca",
     "toque",
-    "drible"
+    "drible",
+    "falta"
   ],
   "comemoracoes_recentes": [
-    "canto",
     "aviao",
     "carrinho",
-    "canto"
+    "canto",
+    "aviao"
   ],
   "cameras": {
-    "capa": "campo",
-    "evolucao": "aereo",
-    "estadio": "aereo",
-    "comentarios": "celular",
-    "pre_jogo": "campo",
-    "apelido": "close",
-    "fim_de_jogo": "tiao",
-    "tabela": "quadro",
-    "decisao": "rua",
-    "encerramento": "rua",
-    "bilheteria": "campo"
+    "capa": "aereo",
+    "evolucao": "balcao",
+    "estadio": "arquibancada",
+    "comentarios": "rua",
+    "pre_jogo": "vestiario",
+    "apelido": "figurinha",
+    "fim_de_jogo": "placar",
+    "tabela": "card",
+    "decisao": "quadro",
+    "encerramento": "por_do_sol",
+    "bilheteria": "caderno"
   },
   "temporadas": [
     {
