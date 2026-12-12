@@ -1,0 +1,151 @@
+{
+  "dia": 36,
+  "seguidores_ontem": 678,
+  "seguidores_hoje": 680,
+  "post_anterior": {
+    "id": "18005729547020488",
+    "caption": "DIA 35 do Poeira FC ⚽\n\nO bar da Cida vira o Restaurante Cida Poeira, como sugeriu o Rod, ou outra ideia? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+    "comments_count": 5,
+    "like_count": 30,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgzW3KUOsY3/",
+    "timestamp": "2026-12-11T09:01:26+0000"
+  },
+  "curtidas": 30,
+  "receita_curtidas": 30,
+  "caixa_atual": 20292.0,
+  "caixa_com_curtidas": 20322.0,
+  "top_comentarios": [
+    {
+      "usuario": "antoniecharlles",
+      "texto": "Próximo jogo em casa, vamos fazer uma promoção de ingressos, pra vê se sai desses 600 torcedores aí e aumenta.",
+      "curtidas": 2,
+      "id": "17919531948489588",
+      "timestamp": "2026-12-11T10:10:25+0000"
+    },
+    {
+      "usuario": "eudes_andre03",
+      "texto": "Eudes saiu do time ? só tem  ataque no time?",
+      "curtidas": 1,
+      "id": "18121001078036273",
+      "timestamp": "2026-12-11T09:22:17+0000"
+    },
+    {
+      "usuario": "duarte47_",
+      "texto": "Vamos dá atenção pra base ver se tem algum jovem promissor",
+      "curtidas": 1,
+      "id": "18496522081114403",
+      "timestamp": "2026-12-11T10:12:42+0000"
+    },
+    {
+      "usuario": "_guigs12",
+      "texto": "Tem que melhorar o campo para evitar lesões esta na hora ja",
+      "curtidas": 0,
+      "id": "18112960688193044",
+      "timestamp": "2026-12-11T11:23:23+0000"
+    },
+    {
+      "usuario": "rcacau",
+      "texto": "Bom jogo... E bela vitória.... Bora fazer história.... Poeira vai disputar a libertadores... Hahahah",
+      "curtidas": 0,
+      "id": "17921236605469914",
+      "timestamp": "2026-12-11T11:27:27+0000"
+    }
+  ],
+  "avaliacao_comentarios": [
+    {
+      "indice": 0,
+      "usuario": "antoniecharlles",
+      "curtidas": 2,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 1,
+      "usuario": "eudes_andre03",
+      "curtidas": 1,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 2,
+      "usuario": "duarte47_",
+      "curtidas": 1,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 3,
+      "usuario": "_guigs12",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 4,
+      "usuario": "rcacau",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    }
+  ],
+  "enquetes": [],
+  "decisao": null,
+  "encerrar_enquetes": [],
+  "nova_enquete": null,
+  "proxima_decisao": {
+    "pergunta": "Gramado novo pra acabar com as carecas do campo, ideia do Guigs, peneira na base, ideia do Duarte, ou outra ideia?",
+    "opcoes": [
+      "Gramado novo",
+      "Peneira na base",
+      "Sua ideia aqui?"
+    ]
+  },
+  "tema": "TRAZ TEU PARÇA",
+  "tema_falado": "traz teu parça",
+  "piada": null,
+  "historia": {
+    "comentarios": [
+      {
+        "narracao": "O Antônio deu a ideia e a Cida aprovou: Promoção Traz Teu Parça! Marca nos comentários aquele amigo que ainda não segue o Poeira! O Eudes perguntou se saiu do time... calma, zagueiro, hoje tem trabalho pra você. E o Cacau já tá sonhando com a Libertadores!",
+        "comentarios": [
+          {
+            "usuario": "antoniecharlles",
+            "texto": "Próximo jogo em casa, vamos fazer uma promoção de ingressos, pra vê se sai desses 600 torcedores aí e aumenta.",
+            "curtidas": 2,
+            "chave": "promoção",
+            "selo": "COMENTÁRIO MAIS CURTIDO"
+          },
+          {
+            "usuario": "eudes_andre03",
+            "texto": "Eudes saiu do time ? só tem ataque no time?",
+            "curtidas": 1,
+            "chave": "eudes"
+          },
+          {
+            "usuario": "rcacau",
+            "texto": "Bora fazer história.... Poeira vai disputar a libertadores... Hahahah",
+            "curtidas": 0,
+            "chave": "libertadores"
+          }
+        ]
+      }
+    ]
+  }
+}
