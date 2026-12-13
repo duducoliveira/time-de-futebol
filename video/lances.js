@@ -32,6 +32,7 @@ function temposLance(c) {
   const T = { tipo };
   const bateu = quandoN(c, 'bateu', 0, 2.4);
   if (tipo === 'drible') { T.a = quandoN(c, 'passou', 0, 1.0); T.b = quandoN(c, 'passou', 1, T.a + 0.8); T.chute = Math.max(T.b + 0.5, bateu); }
+  else if (tipo === 'bicicleta') { T.a = Math.max(0.9, quandoN(c, 'cruz', 0, 0) + 0.9); T.chute = Math.max(T.a + 1.2, quandoN(c, 'bicic', 0, T.a + 1.6) - 0.1); }
   else if (tipo === 'cabeca') { T.a = Math.max(0.9, quandoN(c, 'cruz', 0, 0) + 0.9); T.chute = Math.max(T.a + 1.0, quandoN(c, 'cabe', 0, T.a + 1.4) - 0.15); }
   else if (tipo === 'contra') { T.a = Math.max(0.9, quandoN(c, 'cruz', 0, 0) + 0.9); T.chute = Math.max(T.a + 1.0, quandoN(c, 'cortar', 0, T.a + 1.4)); }
   else if (tipo === 'falta') { T.a = quandoN(c, 'ajeit', 0, 1.2); T.chute = Math.max(T.a + 0.8, bateu); }
@@ -64,6 +65,18 @@ function coreografia(E, dd, T) {
     corre([[0, at(10.5), tvD(-3)], [T.b - 0.15, at(11.6), tvD(-2)], [T.b + 0.3, at(12), tvD(-7)]], vDf(3), { cai: T.b + 0.1 });
     const c0 = conduz(A[0]);
     bola = t => t < T.chute ? (([x, y]) => [x, y, Math.abs(Math.sin(t * 9)) * m(0.08)])(c0(t)) : voo(t, T.chute, ent, c0(T.chute), alvo, m(0.3));
+  } else if (tp === 'bicicleta') {
+    // bicicleta: cruzamento do lado de lá; o autor, de costas pro gol na marca do pênalti, se joga para trás e
+    // acerta a bola no alto (1,6 m), virando o corpo no ar
+    corre([[0, at(14), tvD(-24)], [T.a, at(4), tvD(-25)], [ent + 2, at(3.5), tvD(-25)]], pas);
+    const ponto = [at(9), tvD(0)], hc = m(1.6);
+    corre([[0, at(15), tvD(6)], [T.a, at(10.5), tvD(2)], [T.chute - 0.3, ponto[0], ponto[1] + 4], [T.chute + 0.5, ponto[0] - dir * tvM(0.4), ponto[1] + 4], fim(5)], autor,
+      { autor: true, bici: [T.chute - 0.35, T.chute + 0.55] });
+    corre([[0, at(6), tvD(-6)], [T.chute, at(7.5), tvD(-1.5)]], vDf(3), { pulo: [T.chute - 0.2, T.chute + 0.2] });
+    const c0 = conduz(A[0], 0);
+    alvo = [at(-0.6), yG + canto * 2.4 * TV.P, m(1.9)];
+    bola = t => t < T.a ? c0(t) : t < T.chute ? voo(t, T.a, T.chute, [at(4) - frente, tvD(-25), 0], [ponto[0], ponto[1], hc], m(2.2))
+      : voo(t, T.chute, ent, [ponto[0], ponto[1], hc], alvo, m(0.3));
   } else if (tp === 'cabeca' || tp === 'contra') {
     // cruzamento da linha de fundo, do lado de lá; a bola encontra a cabeça na marca do pênalti (ou o zagueiro, no gol contra)
     corre([[0, at(14), tvD(-24)], [T.a, at(4), tvD(-25)], [ent + 2, at(3.5), tvD(-25)]], pas);
@@ -113,6 +126,7 @@ function coreografia(E, dd, T) {
   const pos = { toque: [[8, -11, 0], [19, 15, 1], [24, -12, 1], [14, 17, 0], [34, 2, 1], [6, 7, 0]],
     drible: [[7, 8, 0], [24, -10, 1], [17, 16, 0], [29, 6, 1], [5, -9, 0], [33, -14, 1]],
     cabeca: [[9, 6, 0], [12, 12, 1], [17, -4, 1], [22, 9, 0], [6, 10, 0], [28, -8, 1]],
+    bicicleta: [[12, 8, 0], [13, 13, 1], [17, -5, 1], [22, 9, 0], [6, 11, 0], [28, -8, 1]],
     contra: [[9, 6, 0], [12, 12, 1], [17, -4, 1], [22, 9, 0], [8, 11, 0], [28, -8, 1]],
     falta: [[6, -6, 0], [6, 4, 1], [8, 8, 0], [5, -10, 1], [26, -9, 1], [12, 12, 0]],
     penalti: [[13, -22, 0], [15, 22, 1], [11, -23, 1], [9, 22, 0], [17, -21.5, 1], [12, 24, 0]],   // fora da área (dos lados) e fora da meia-lua
@@ -229,9 +243,15 @@ function lanceGolV2(t, E, c) {
       const r = clamp((t - tHeroi - ic * 0.3) / 1.4), qy = easeOut(clamp(r * 2)), qx = easeOut(clamp(r * 1.4 - 0.3)), [hx, hy] = trajeto(heroi.pts, t);
       x += (hx + vaga[ic] * perto - x) * qx; y += (hy + (monte ? (ic ? 6 : -4) : 0) - y) * qy;
     }
+    // bicicleta: o corpo sobe ~1 m e gira para trás (cabeça para baixo no chute) e cai de costas no chão
+    let bici = 0, biciRot = 0;
+    if (a.bici && t > a.bici[0]) { const kb = clamp((t - a.bici[0]) / (a.bici[1] - a.bici[0]));
+      const ang = (kb <= 0.6 ? 180 * kb / 0.6 : 180 - 90 * (kb - 0.6) / 0.4) * (t > a.bici[1] + 0.8 ? Math.max(0, 1 - (t - a.bici[1] - 0.8) / 0.5) : 1);
+      biciRot = C.dir * ang;
+      bici = Math.sin(kb * Math.PI) * m(1.0) - m(0.75) * Math.abs(Math.sin(ang * Math.PI / 180)); }
     const pulo = a.pulo && t > a.pulo[0] && t < a.pulo[1] ? Math.sin((t - a.pulo[0]) / (a.pulo[1] - a.pulo[0]) * Math.PI) * m(0.4) : 0;
     const caiu = a.cai && t > a.cai;
-    let pose = null, rot = 0;
+    let pose = null, rot = biciRot;
     if (a === aut && (a.contra || dd.defesa) && t > ent) pose = 'normal';
     else if ((a === aut || a === fest) && t > ent + (a === fest ? 0.3 : 0)) {
       if (tipoCom === 'aviao') pose = 'aviao';
@@ -240,15 +260,16 @@ function lanceGolV2(t, E, c) {
     } else if (pulo || (a.festa && t > ent + 0.3)) pose = 'comemora';
     else if (caiu) { pose = 'normal'; rot = C.dir * 70 * clamp((t - a.cai) / 0.3); }
     else if (Math.abs(t - T.chute) < 0.22 && a === aut) pose = 'chute';
+    if (a.bici && t > a.bici[0] && t < ent) pose = 'chute';
     // parado quando a trajetória não anda (barreira, quem espera o pênalti)
     const [x2, y2] = trajeto(a.pts, t + 0.05), anda = Math.hypot(x2 - x, y2 - y) > 1.5;
     const correndo = !pose && anda && !a.barreira && !(a.figurante && a.devagar);
     const vis = (a.contra || (dd.defesa && a === aut)) && t > ent ? { ...a.vis, expr: 'triste' } : a.vis;
     camadas.push([y, () => {
-      const [sx, sy] = tvP(x, y, cam, pulo + (tipoCom === 'carrinho' && (a === aut || a === fest) && t > ent ? -10 : 0));
+      const [sx, sy] = tvP(x, y, cam, pulo + bici + (tipoCom === 'carrinho' && (a === aut || a === fest) && t > ent ? -10 : 0));
       if (sx < TV_X0 || sx > TV_X1) return '';
       const passo = correndo ? (Math.floor(t * (a.figurante ? 4 : 7) + i) % 2 ? 'chute' : 'normal') : pose;
-      return `<g transform="translate(${sx} ${sy}) rotate(${rot})">${pessoa({ ...vis, pose: passo }, t, { s: tvK(y), fase: i, espelho: C.dir < 0 }).replace(/class="rosto" /g, '')}</g>`;
+      return `<g transform="translate(${sx} ${sy}) rotate(${rot} 0 ${a.bici ? (-m(0.9) * tvK(y)).toFixed(1) : 0})">${pessoa({ ...vis, pose: passo }, t, { s: tvK(y), fase: i, espelho: C.dir < 0 }).replace(/class="rosto" /g, '')}</g>`;
     }]);
   });
   // monte: depois do gol, dois companheiros correm e abraçam o autor

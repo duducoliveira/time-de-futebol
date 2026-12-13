@@ -252,7 +252,7 @@ const TIPOS = {
         s += pop(t, T.entra + 1.5, W / 2, 470, pilula(q.apelido.toUpperCase(), { tam: 54, bg: CORES.laranja, cor: OUT, rot: 2 }));
       }
     }
-    const nomes = { falta: 'FALTA', penalti: 'PÊNALTI', cabeca: 'DE CABEÇA', longe: 'DE LONGE', drible: 'NO DRIBLE', contra: 'GOL CONTRA' };
+    const nomes = { bicicleta: 'DE BICICLETA', falta: 'FALTA', penalti: 'PÊNALTI', cabeca: 'DE CABEÇA', longe: 'DE LONGE', drible: 'NO DRIBLE', contra: 'GOL CONTRA' };
     if (nomes[dd.lance_tipo] && t < T.entra) s += pop(t, 0.2, W - 190, 420, pilula(nomes[dd.lance_tipo], { tam: 34, bg: '#e63946', py: 10 }));
     s += placarCanto(sg(dd.mandante), sg(dd.visitante), pl[0], pl[1], dd.minuto);
     return s;

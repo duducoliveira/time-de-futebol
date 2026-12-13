@@ -1,0 +1,134 @@
+{
+  "dia": 37,
+  "seguidores_ontem": 680,
+  "seguidores_hoje": 684,
+  "post_anterior": {
+    "id": "18195918400410396",
+    "caption": "DIA 36 do Poeira FC ⚽\n\nGramado novo pra acabar com as carecas do campo, ideia do Guigs, peneira na base, ideia do Duarte, ou outra ideia? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+    "comments_count": 7,
+    "like_count": 38,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dg17sKXKeH1/",
+    "timestamp": "2026-12-12T09:02:13+0000"
+  },
+  "curtidas": 38,
+  "receita_curtidas": 38,
+  "caixa_atual": 20322.0,
+  "caixa_com_curtidas": 20360.0,
+  "top_comentarios": [
+    {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Cadê meu gol de bicicleta",
+      "curtidas": 2,
+      "id": "18262561606308959",
+      "timestamp": "2026-12-12T13:43:24+0000"
+    },
+    {
+      "usuario": "lernerbruninho",
+      "texto": "Temos que treinar mais esse nosso goleiro.",
+      "curtidas": 1,
+      "id": "18111764378209067",
+      "timestamp": "2026-12-12T11:25:13+0000"
+    },
+    {
+      "usuario": "rlk.kauaww",
+      "texto": "👏👏👏👏",
+      "curtidas": 0,
+      "id": "18136226866804647",
+      "timestamp": "2026-12-12T11:44:15+0000"
+    },
+    {
+      "usuario": "rcacau",
+      "texto": "E precisa mostrara mais as defesas do goleiro.. torcida não tá botando fé ..",
+      "curtidas": 0,
+      "id": "17912355423331606",
+      "timestamp": "2026-12-12T14:02:50+0000"
+    }
+  ],
+  "avaliacao_comentarios": [
+    {
+      "indice": 0,
+      "usuario": "beniciocarmocarvalho",
+      "curtidas": 2,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 1,
+      "usuario": "lernerbruninho",
+      "curtidas": 1,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 2,
+      "usuario": "rlk.kauaww",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    },
+    {
+      "indice": 3,
+      "usuario": "rcacau",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    }
+  ],
+  "enquetes": [],
+  "decisao": null,
+  "encerrar_enquetes": [],
+  "nova_enquete": null,
+  "proxima_decisao": {
+    "pergunta": "Gramado novo pra acabar com as carecas do campo, ideia do Guigs, ou peneira na base, ideia do Duarte?",
+    "opcoes": [
+      "Gramado novo",
+      "Peneira na base",
+      "Sua ideia aqui?"
+    ]
+  },
+  "tema": "A BICICLETA",
+  "tema_falado": "a bicicleta",
+  "piada": null,
+  "historia": {
+    "comentarios": [
+      {
+        "narracao": "O capitão cobrou de novo: cadê meu gol de bicicleta? O Bruno quer o goleiro treinando mais, e o Cacau reclamou que a torcida não bota fé nele. Pois hoje, os dois vão ter resposta!",
+        "comentarios": [
+          {
+            "usuario": "beniciocarmocarvalho",
+            "texto": "Cadê meu gol de bicicleta",
+            "curtidas": 2,
+            "chave": "bicicleta",
+            "selo": "COMENTÁRIO MAIS CURTIDO"
+          },
+          {
+            "usuario": "lernerbruninho",
+            "texto": "Temos que treinar mais esse nosso goleiro.",
+            "curtidas": 1,
+            "chave": "goleiro"
+          },
+          {
+            "usuario": "rcacau",
+            "texto": "E precisa mostrar mais as defesas do goleiro.. torcida não tá botando fé ..",
+            "curtidas": 0,
+            "chave": "cacau"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -635,6 +635,7 @@ def fechar(estado: dict, briefing: dict) -> tuple[dict, dict]:
                     "toque": f"Lá vai o {P} {lado_lance}... toca pro {A}... bateu! ",
                     "drible": f"O {A} pega a bola {lado_lance}... passou por um... passou por dois... bateu! ",
                     "cabeca": f"Cruzamento do {P}... subiu o {A}... de cabeça! ",
+                    "bicicleta": f"Cruzamento do {P}... o {A} tá de costas pro gol... se jogou... de bicicleta! ",
                     "longe": f"O {A} arrisca de muito longe... bateu! ",
                     "falta": f"Falta pro Poeira na entrada da área. O {A} ajeita a bola... bateu por cima da barreira! ",
                     "penalti": f"Pênalti pro Poeira! O {A} vai pra bola... correu... bateu! ",
