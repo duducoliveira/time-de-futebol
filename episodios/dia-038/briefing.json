@@ -1,0 +1,147 @@
+{
+  "dia": 38,
+  "seguidores_ontem": 684,
+  "seguidores_hoje": 686,
+  "post_anterior": {
+    "id": "18127715891004141",
+    "caption": "DIA 37 do Poeira FC ⚽\n\nGramado novo pra acabar com as carecas do campo, ideia do Guigs, ou peneira na base, ideia do Duarte? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+    "comments_count": 7,
+    "like_count": 17,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dg4gkCyh63M/",
+    "timestamp": "2026-12-13T09:05:05+0000"
+  },
+  "curtidas": 17,
+  "receita_curtidas": 17,
+  "caixa_atual": 20910.0,
+  "caixa_com_curtidas": 20927.0,
+  "top_comentarios": [
+    {
+      "usuario": "beniciocarmocarvalho",
+      "texto": "Fazer uma arquibancada bem maior e melhor e tbm fazer um gramado melhor",
+      "curtidas": 2,
+      "id": "18358748836268657",
+      "timestamp": "2026-12-13T11:04:56+0000"
+    },
+    {
+      "usuario": "_guigs12",
+      "texto": "Gramado novo né, pensando no bem estar de nossos jogadores",
+      "curtidas": 1,
+      "id": "18147503170614450",
+      "timestamp": "2026-12-13T11:42:20+0000"
+    },
+    {
+      "usuario": "eudes_andre03",
+      "texto": "Uniforme novo",
+      "curtidas": 0,
+      "id": "18151616932572068",
+      "timestamp": "2026-12-13T09:31:36+0000"
+    },
+    {
+      "usuario": "rod_ro81",
+      "texto": "Vamos fazer o restaurante / churrascaria Cida Poeira. Vai ser o local das comemorações. 🥳",
+      "curtidas": 0,
+      "id": "17999219648848410",
+      "timestamp": "2026-12-13T16:51:29+0000"
+    }
+  ],
+  "avaliacao_comentarios": [
+    {
+      "indice": 0,
+      "usuario": "beniciocarmocarvalho",
+      "curtidas": 2,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 1,
+      "usuario": "_guigs12",
+      "curtidas": 1,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "Grama no campo já foi feito",
+      "revisar": false
+    },
+    {
+      "indice": 2,
+      "usuario": "eudes_andre03",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+      "revisar": true
+    },
+    {
+      "indice": 3,
+      "usuario": "rod_ro81",
+      "curtidas": 0,
+      "viavel": false,
+      "acoes": [],
+      "custo": 0.0,
+      "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+      "revisar": true
+    }
+  ],
+  "enquetes": [],
+  "decisao": {
+    "comentario": null,
+    "acoes": [
+      "grama"
+    ],
+    "autor": "_guigs12",
+    "titulo": "Gramado novo",
+    "interpretacao": "Grama esmeralda em placas, plantada por gente que entende.",
+    "custo": 6000,
+    "efeitos": {
+      "estrutura.gramado": "grama"
+    },
+    "narracao_obra": "O Guigs e o capitão pediram, e a Cida liberou: seis mil reais em grama esmeralda nova, em placas. Acabaram as carecas! Agora o campo do Poeira é tapete."
+  },
+  "encerrar_enquetes": [],
+  "nova_enquete": null,
+  "proxima_decisao": {
+    "pergunta": "Restaurante Cida Poeira, ideia do Rod, arquibancada maior, do Benício, ou uniforme novo, do Eudes?",
+    "opcoes": [
+      "Restaurante Cida Poeira",
+      "Arquibancada maior",
+      "Uniforme novo"
+    ]
+  },
+  "tema": "GRAMADO NOVO",
+  "tema_falado": "gramado novo",
+  "piada": null,
+  "historia": {
+    "comentarios": [
+      {
+        "narracao": "Ontem a pergunta foi o gramado, e o Guigs respondeu na hora: gramado novo, pelo bem dos jogadores! O capitão quer também uma arquibancada maior, o Eudes pediu uniforme novo, e o Rod não desiste do Restaurante Cida Poeira, pra ser o lugar das comemorações!",
+        "comentarios": [
+          {
+            "usuario": "_guigs12",
+            "texto": "Gramado novo né, pensando no bem estar de nossos jogadores",
+            "curtidas": 1,
+            "chave": "gramado",
+            "selo": "DECIDIU"
+          },
+          {
+            "usuario": "beniciocarmocarvalho",
+            "texto": "Fazer uma arquibancada bem maior e melhor e tbm fazer um gramado melhor",
+            "curtidas": 2,
+            "chave": "arquibancada"
+          },
+          {
+            "usuario": "rod_ro81",
+            "texto": "Vamos fazer o restaurante / churrascaria Cida Poeira. Vai ser o local das comemorações. 🥳",
+            "curtidas": 0,
+            "chave": "restaurante"
+          }
+        ]
+      }
+    ]
+  }
+}
