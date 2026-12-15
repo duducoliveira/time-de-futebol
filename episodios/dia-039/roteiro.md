@@ -28,7 +28,7 @@ Torcida: 688 · Caixa: R$ 18.878 · Posição: 2º
 > Rodada 17, fora de casa, contra o Cerâmica Paulistinha. Detalhe: o troféu deles é um vaso.
 
 ## 06-apelido
-**Na tela:** DE OLHO NO CERÂMICA PAULISTINHA
+**Na tela:** DE OLHO NO CERÂMICA
 
 > Fica de olho no volante do Cerâmica Paulistinha, o Sogra: aparece em todo lugar sem ser chamado!
 
