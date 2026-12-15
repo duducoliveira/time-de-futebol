@@ -239,7 +239,7 @@ const VARIACOES = {
       s += pop(t, tA - 0.1, W / 2, 1360, tituloGrande(titulo, { tam, cor: CORES.amarelo, rot: -3 }));
       s += pop(t, tA + 0.6, W / 2, 1520, pilula(`"${(dd.piada || '').toUpperCase()}"`, { tam: 38, bg: CORES.creme, cor: OUT, rot: 2 }));
       if (seg) s += pop(t, 0.2, W / 2, 140, pilula('CANDIDATO À PENEIRA DOS 500', { tam: 40, bg: CORES.vinho, rot: -2 }));
-      else if (!nosso) s += pop(t, 0.2, W / 2, 140, pilula(`DE OLHO NO ${(dd.time || '').toUpperCase()}`, { tam: 40, bg: '#495057', rot: -2 }));
+      else if (!nosso) s += pop(t, 0.2, W / 2, 140, pilula(c.texto_tela?.[0] || `DE OLHO NO ${(dd.time || '').toUpperCase()}`, { tam: 40, bg: '#495057', rot: -2 }));
       return s;
     },
   },
