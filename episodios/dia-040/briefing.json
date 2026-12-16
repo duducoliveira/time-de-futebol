@@ -1,0 +1,196 @@
+{
+ "dia": 40,
+ "seguidores_ontem": 688,
+ "seguidores_hoje": 707,
+ "post_anterior": {
+  "id": "18353257825253910",
+  "caption": "DIA 39 do Poeira FC ⚽\n\nCobertura na arquibancada, ideia do Pablo, Restaurante Cida Poeira, do Rod, ou outra ideia? O comentário viável mais curtido decide.\n\n1 seguidor = 1 torcedor no estádio\n1 curtida = +R$ 1 no caixa\n\n#futebol #varzea #futebolamador #futebolraiz",
+  "comments_count": 8,
+  "like_count": 91,
+  "media_product_type": "REELS",
+  "media_type": "VIDEO",
+  "permalink": "https://www.instagram.com/reel/Dg9qDpXh2zs/",
+  "timestamp": "2026-12-15T09:01:38+0000"
+ },
+ "curtidas": 91,
+ "receita_curtidas": 91,
+ "caixa_atual": 18878.0,
+ "caixa_com_curtidas": 18969.0,
+ "top_comentarios": [
+  {
+   "usuario": "flavinhorodriques",
+   "texto": "Jogo de amanhã 3x0 e vai ter aquele gol de novo de bicicleta bem no ângulo... Agora e cobertura para a arquibancada... Sol tá muito quente 🥵🥵",
+   "curtidas": 4,
+   "id": "17918498787558256",
+   "timestamp": "2026-12-15T09:17:36+0000"
+  },
+  {
+   "usuario": "antoniecharlles",
+   "texto": "Vamos fazer uma grande festa no último jogo, fazer bandeirao, corneta, vamos empurrar nosso time pra golear e ficarmos em primeiro e sermos campeões. \"Ei imperial, vai tomar caju\"",
+   "curtidas": 2,
+   "id": "18131448847859271",
+   "timestamp": "2026-12-15T10:00:53+0000"
+  },
+  {
+   "usuario": "beniciocarmocarvalho",
+   "texto": "Cadê meu gol por partida",
+   "curtidas": 1,
+   "id": "18143037052643950",
+   "timestamp": "2026-12-15T11:00:33+0000"
+  },
+  {
+   "usuario": "mob_baiano_ap",
+   "texto": "Quero ser jogador",
+   "curtidas": 0,
+   "id": "18138834010811951",
+   "timestamp": "2026-12-15T10:17:45+0000"
+  },
+  {
+   "usuario": "eudes_andre03",
+   "texto": "Pode deixar que na grande jogo de amanhã não passa nada",
+   "curtidas": 0,
+   "id": "18107602775535818",
+   "timestamp": "2026-12-15T10:24:32+0000"
+  },
+  {
+   "usuario": "_guigs12",
+   "texto": "Na final seria legal investir em fumaça,  bandeiras etc para incentivar os jogadores na entrada no campo 🔥",
+   "curtidas": 0,
+   "id": "17877343137646837",
+   "timestamp": "2026-12-15T11:15:54+0000"
+  }
+ ],
+ "avaliacao_comentarios": [
+  {
+   "indice": 0,
+   "usuario": "flavinhorodriques",
+   "curtidas": 4,
+   "viavel": true,
+   "acoes": [
+    "arquibancada"
+   ],
+   "custo": 1200.0,
+   "motivo": null,
+   "revisar": false
+  },
+  {
+   "indice": 1,
+   "usuario": "antoniecharlles",
+   "curtidas": 2,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+   "revisar": true
+  },
+  {
+   "indice": 2,
+   "usuario": "beniciocarmocarvalho",
+   "curtidas": 1,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+   "revisar": true
+  },
+  {
+   "indice": 3,
+   "usuario": "mob_baiano_ap",
+   "curtidas": 0,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+   "revisar": true
+  },
+  {
+   "indice": 4,
+   "usuario": "eudes_andre03",
+   "curtidas": 0,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "é do elenco/comissão: promessa ou tática, não pedido",
+   "revisar": true
+  },
+  {
+   "indice": 5,
+   "usuario": "_guigs12",
+   "curtidas": 0,
+   "viavel": false,
+   "acoes": [],
+   "custo": 0.0,
+   "motivo": "não pede nada do catálogo (revisar manualmente se for uma boa ideia)",
+   "revisar": true
+  }
+ ],
+ "enquetes": [],
+ "decisao": {
+  "comentario": 0,
+  "acoes": [],
+  "autor": "flavinhorodriques",
+  "titulo": "Cobertura na arquibancada",
+  "interpretacao": "Cobertura de telha na arquibancada nova, pra torcida não fritar no sol. A obra começa nas férias e fica pronta pra próxima temporada.",
+  "custo": 5000,
+  "efeitos": {
+   "estrutura.cobertura_encomendada": true
+  },
+  "narracao_obra": "Pedido do Flávio, o mais curtido: cobertura na arquibancada, que o sol tá de fritar ovo! Cinco mil reais em telha. A obra começa nas férias e fica pronta pra próxima temporada."
+ },
+ "encerrar_enquetes": [],
+ "nova_enquete": null,
+ "proxima_decisao": {
+  "pergunta": "Campeão faz o quê com o prêmio? Dá sua ideia!",
+  "opcoes": [
+   "Festa do título?",
+   "Reforma na sede?",
+   "Outra ideia?"
+  ]
+ },
+ "tema": "A FINAL!",
+ "tema_falado": "a final",
+ "piada": null,
+ "historia": {
+  "comentarios": [
+   {
+    "narracao": "Nos comentários, o Flávio cravou: três a zero, com gol de bicicleta no ângulo! O Antônio e o Guigs pediram festa na entrada do time, com bandeirão, corneta e fumaça. E o Eudes prometeu: na final, não passa nada!",
+    "comentarios": [
+     {
+      "usuario": "flavinhorodriques",
+      "texto": "Jogo de amanhã 3x0 e vai ter aquele gol de novo de bicicleta bem no ângulo... Agora e cobertura para a arquibancada... Sol tá muito quente 🥵🥵",
+      "curtidas": 4,
+      "chave": "bicicleta",
+      "selo": "COMENTÁRIO MAIS CURTIDO"
+     },
+     {
+      "usuario": "antoniecharlles",
+      "texto": "Vamos fazer uma grande festa no último jogo, fazer bandeirao, corneta, vamos empurrar nosso time pra golear e ficarmos em primeiro e sermos campeões.",
+      "curtidas": 2,
+      "chave": "festa",
+      "selo": "A ORGANIZADA TOPOU"
+     },
+     {
+      "usuario": "eudes_andre03",
+      "texto": "Pode deixar que na grande jogo de amanhã não passa nada",
+      "curtidas": 0,
+      "chave": "passa",
+      "selo": "PROMESSA"
+     }
+    ]
+   }
+  ],
+  "depois_jogo": [
+   {
+    "tipo": "festa",
+    "narracao": "E no outro jogo... o Unidos da Ladeira segurou o Imperial! Um a um! Quarenta pontos pro Poeira, trinta e oito pro Imperial. É CAMPEÃO! O POEIRA É CAMPEÃO DA SEGUNDA DIVISÃO DA VÁRZEA! E o Flávio acertou o placar! O capitão Benício levanta a taça!",
+    "texto_tela": [
+     "CAMPEÃO DA 2ª DIVISÃO!"
+    ],
+    "dados": {
+     "campeao": true,
+     "titulo": "CAMPEÃO!"
+    }
+   }
+  ]
+ }
+}
