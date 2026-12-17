@@ -13,8 +13,8 @@
     "piada_estadio": "E quando venta, você entende o nome do time.",
     "capitao": "7"
   },
-  "dia": 40,
-  "caixa": 17972.0,
+  "dia": 41,
+  "caixa": 18004.0,
   "moeda": "R$",
   "regras": {
     "por_curtida": 1,
@@ -26,7 +26,7 @@
     "placas_por_jogo": 300
   },
   "torcida": {
-    "seguidores": 707,
+    "seguidores": 705,
     "historico": [
       {
         "dia": 1,
@@ -227,6 +227,11 @@
         "dia": 40,
         "seguidores": 707,
         "data": "2026-12-16T07:02:44+00:00"
+      },
+      {
+        "dia": 41,
+        "seguidores": 705,
+        "data": "2026-12-17T01:11:55+00:00"
       }
     ]
   },
@@ -3348,8 +3353,23 @@
         "video": "https://raw.githubusercontent.com/duducoliveira/poeirafc-videos/main/dia-040.mp4",
         "agendado_para": "2026-12-16T06:00-03:00",
         "status": "scheduled",
-        "sem_aprovacao": true
+        "sem_aprovacao": true,
+        "id": "18106040261435035",
+        "permalink": "https://www.instagram.com/reel/DhAO7I1MpU5/"
       }
+    },
+    {
+      "dia": 41,
+      "data": "2026-12-17T01:11:55+00:00",
+      "proxima_decisao": {
+        "pergunta": "Qual foi o seu momento favorito do Poeira?",
+        "opcoes": [
+          "A bicicleta do Benício?",
+          "Os dois títulos?",
+          "Outro momento?"
+        ]
+      },
+      "post": null
     }
   ],
   "decisoes": [
@@ -4399,6 +4419,12 @@
       "valor": 350,
       "descricao": "estacionamento rodada 18 (35 carros)",
       "saldo": 17972.0
+    },
+    {
+      "dia": 41,
+      "valor": 32,
+      "descricao": "curtidas do dia 40",
+      "saldo": 18004.0
     }
   ],
   "linha_do_tempo": [
@@ -4767,7 +4793,7 @@
       "evento": "Rodada 18: Poeira FC 3 x 0 Sport Club Rodoviária (vitória)"
     }
   ],
-  "atualizado_em": "2026-12-16T07:02:44+00:00",
+  "atualizado_em": "2026-12-17T01:11:55+00:00",
   "piadas_usadas": [
     "Whisky do Paraguai",
     "Viagra em Idoso",
@@ -4827,16 +4853,16 @@
     "canto"
   ],
   "cameras": {
-    "capa": "campo",
-    "evolucao": "aereo",
-    "estadio": "aereo",
-    "comentarios": "celular",
+    "capa": "aereo",
+    "evolucao": "balcao",
+    "estadio": "arquibancada",
+    "comentarios": "rua",
     "pre_jogo": "vestiario",
     "apelido": "close",
     "fim_de_jogo": "tiao",
     "tabela": "quadro",
-    "decisao": "rua",
-    "encerramento": "rua",
+    "decisao": "mural",
+    "encerramento": "por_do_sol",
     "bilheteria": "caderno"
   },
   "temporadas": [
